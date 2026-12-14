@@ -1,0 +1,27 @@
+{
+  "run_id": "2026-12-14T21-21-33Z",
+  "builder_version": "2.0",
+  "taxonomy_version": "2026-09-07.1",
+  "built_at": "2026-12-14T21:23:09.141Z",
+  "platforms": {
+    "reelshort": {
+      "status": "ok",
+      "titles": 408,
+      "with_views": 408,
+      "detail_coverage": null
+    },
+    "dramabox": {
+      "status": "ok",
+      "titles": 64,
+      "with_views": 64,
+      "detail_coverage": {
+        "requested": 64,
+        "fetched": 64
+      }
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
