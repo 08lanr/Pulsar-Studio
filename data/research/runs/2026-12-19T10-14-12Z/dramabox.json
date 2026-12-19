@@ -1,0 +1,4847 @@
+{
+ "platform": "dramabox",
+ "collector_version": "0.2",
+ "started_at": "2026-12-19T10:14:19.559Z",
+ "fetched_at": "2026-12-19T10:15:32.566Z",
+ "source_urls": [
+  "https://www.dramaboxapp.com/",
+  "https://www.dramaboxapp.com/more/trending",
+  "https://www.dramaboxapp.com/more/must-sees",
+  "https://www.dramaboxapp.com/more/hidden-gems",
+  "https://www.dramaboxapp.com/browse"
+ ],
+ "genres": [
+  {
+   "id": 0,
+   "name": "all"
+  },
+  {
+   "id": 534,
+   "name": "Werewolves"
+  },
+  {
+   "id": 271,
+   "name": "Avenge"
+  },
+  {
+   "id": 189,
+   "name": "Divine Tycoon"
+  },
+  {
+   "id": 253,
+   "name": "Love Triangle"
+  },
+  {
+   "id": 260,
+   "name": "Revenge"
+  },
+  {
+   "id": 273,
+   "name": "Paranormal"
+  },
+  {
+   "id": 287,
+   "name": "Sudden Wealth"
+  },
+  {
+   "id": 566,
+   "name": "Cinderella"
+  },
+  {
+   "id": 288,
+   "name": "Underdog Rise"
+  },
+  {
+   "id": 184,
+   "name": "Son-in-Law"
+  },
+  {
+   "id": 185,
+   "name": "Secret Identity"
+  },
+  {
+   "id": 252,
+   "name": "Second-chance Love"
+  },
+  {
+   "id": 567,
+   "name": "Comedy"
+  },
+  {
+   "id": 250,
+   "name": "Marriage"
+  },
+  {
+   "id": 563,
+   "name": "Mafia"
+  },
+  {
+   "id": 583,
+   "name": "Forbidden Love"
+  },
+  {
+   "id": 262,
+   "name": "Uplifting Series"
+  },
+  {
+   "id": 249,
+   "name": "Strong Female Lead"
+  },
+  {
+   "id": 161,
+   "name": "Romance"
+  },
+  {
+   "id": 269,
+   "name": "CEO"
+  },
+  {
+   "id": 276,
+   "name": "Marriage Before Love"
+  },
+  {
+   "id": 291,
+   "name": "Fantasy"
+  },
+  {
+   "id": 281,
+   "name": "Information Gaps"
+  },
+  {
+   "id": 255,
+   "name": "Soulmate"
+  },
+  {
+   "id": 265,
+   "name": "Concealed Identity"
+  },
+  {
+   "id": 261,
+   "name": "Counterattack"
+  },
+  {
+   "id": 586,
+   "name": "Disguise"
+  },
+  {
+   "id": 248,
+   "name": "Sweet Love"
+  },
+  {
+   "id": 264,
+   "name": "Suspense"
+  },
+  {
+   "id": 676,
+   "name": "Betrayal"
+  },
+  {
+   "id": 160,
+   "name": "Urban"
+  },
+  {
+   "id": 284,
+   "name": "Turbulent Love"
+  },
+  {
+   "id": 169,
+   "name": "복수"
+  },
+  {
+   "id": 274,
+   "name": "Werewolf"
+  },
+  {
+   "id": 207,
+   "name": "Mystery"
+  },
+  {
+   "id": 286,
+   "name": "Super Power"
+  },
+  {
+   "id": 267,
+   "name": "Enemies to Lovers"
+  },
+  {
+   "id": 258,
+   "name": "Billionaire"
+  },
+  {
+   "id": 263,
+   "name": "Rebirth"
+  },
+  {
+   "id": 275,
+   "name": "Contract Lover"
+  },
+  {
+   "id": 283,
+   "name": "Toxic Love"
+  },
+  {
+   "id": 292,
+   "name": "Wealthy"
+  },
+  {
+   "id": 212,
+   "name": "Humor"
+  },
+  {
+   "id": 257,
+   "name": "True Love"
+  },
+  {
+   "id": 677,
+   "name": "Misunderstanding"
+  },
+  {
+   "id": 266,
+   "name": "Comeback"
+  },
+  {
+   "id": 285,
+   "name": "Toxic Relationship"
+  },
+  {
+   "id": 251,
+   "name": "Contract Marriage"
+  },
+  {
+   "id": 498,
+   "name": "Family"
+  },
+  {
+   "id": 278,
+   "name": "Time Travel"
+  },
+  {
+   "id": 254,
+   "name": "Bitter Love"
+  },
+  {
+   "id": 256,
+   "name": "Destiny"
+  },
+  {
+   "id": 259,
+   "name": "Twisted"
+  }
+ ],
+ "lists": [
+  {
+   "list": "home-top",
+   "name": "Top Hits",
+   "chart": true,
+   "fetched_at": "2026-12-19T10:14:20.518Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "41000105284",
+     "title": "Whirlwind Vows: The Storm of Love",
+     "blurb": "After her father ends up in a vegetative state, Sophie Lush is tricked by her stepmother and stepsister into sleeping with a stranger, then kicked out of her home. To pay for her father’s medical bills, she sells the ring left behind by the stranger, not knowing that he is Colin Reid, the CEO of Mirage Corp. Unbeknownst to her, Colin searches for her for years but fails to track her down. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105284/41000105284.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Second Chance",
+      "Billionaire"
+     ],
+     "genres": [
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 99,
+     "rating": null,
+     "card_view_count": 16571,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000119953",
+     "title": "Queen Mom Rules",
+     "blurb": "At her parents' anniversary party, a successful CEO is dismissed as a low-class nobody, her diamond gift is called fake, and she's even banned from the table!",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000119953/41000119953.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Family",
+      "Strong Female Lead",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 63,
+     "rating": null,
+     "card_view_count": 19467,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "42000038333",
+     "title": "Married to the Dragon King, Both Princes  Went Mad",
+     "blurb": "When Ayla walks away from her two fiances and accepts the feared Beast King's proposal, both princes risk their throne, their kingdom, and their lives to win back the woman they threw away.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038333/42000038333.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Second Chance",
+      "Love After Marriage"
+     ],
+     "genres": [
+      "Fantasy"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 51,
+     "rating": null,
+     "card_view_count": 11943,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "home-1268",
+   "name": "必看好剧",
+   "chart": false,
+   "fetched_at": "2026-12-19T10:14:20.518Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "42000036836",
+     "title": "Reborn to Ruin My Fake Daughter",
+     "blurb": "Evelyn, a top Hollywood producer, takes the fall for her adopted daughter, only to be betrayed and left to die. Reborn four years earlier, she vows to expose Claire, reclaim her stolen career, and restore everything to Nora, the biological daughter she once wronged. As family secrets and a long-planned conspiracy emerge, Evelyn and Nora fight through Hollywood’s ruthless world to win back their dignity, dreams, and future.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036836/42000036836.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Family Intrigue"
+     ],
+     "genres": [
+      "Revenge",
+      "Rebirth",
+      "Strong Female Lead",
+      "Comeback"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": null,
+     "card_view_count": 11149,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000119953",
+     "title": "Queen Mom Rules",
+     "blurb": "At her parents' anniversary party, a successful CEO is dismissed as a low-class nobody, her diamond gift is called fake, and she's even banned from the table!",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000119953/41000119953.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Family",
+      "Strong Female Lead",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 63,
+     "rating": null,
+     "card_view_count": 19467,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "42000036897",
+     "title": "He Fell for Me While Wearing My Body",
+     "blurb": "After a kiss swaps the bodies of a bullied scholarship girl and a broke boxer, they must fake a romance to reclaim two cursed pendants. But the rich heir holding the missing half is tied to the boxer's vanished sister—and will kill to bury a school corruption scandal. To expose him, they must risk the bodies they desperately want back.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036897/42000036897.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Student",
+      "Contract Lover"
+     ],
+     "genres": [
+      "Romance"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": null,
+     "card_view_count": 16032,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 4,
+     "book_id": "42000038210",
+     "title": "I Married a Mechanic, He's a Billionaire",
+     "blurb": "Heiress Vivian joins a family reality show, where her stepsister Leah secretly swaps the draw cards to pair her with Trevor, a mechanic from the slums, hoping to make her an online laughingstock. Having foreseen his rise as a battery genius and his tragic death, Vivian chooses to marry him. She funds his research and supports his gifted siblings. Together, they expose the Thorne family's plot to steal his patent, rewrite their fate, and find true love.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038210/42000038210.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Intrigue",
+      "Destined Love"
+     ],
+     "genres": [
+      "Romance",
+      "Marriage Before Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": null,
+     "card_view_count": 12557,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 5,
+     "book_id": "42000036912",
+     "title": "My Sister-in-Law Scorned Me, So I Dethroned My Brother",
+     "blurb": "Elowen, the Elven King's only daughter, is betrayed by her eldest brother Kaelen when his fiancée Morwen abuses her and plots to marry her off to an elderly Goblin King. Furious, her father comes to her rescue and strips Kaelen of his crown. Morwen then uses her unborn child to rally the Council against the King. Elowen exposes Morwen's affair with a stablehand and her pregnancy scheme, before choosing her loyal seventh brother Orion as the new Crown Prince.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036912/42000036912.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Strong Female Lead",
+      "Revenge"
+     ],
+     "genres": [
+      "Fantasy",
+      "Betrayal",
+      "Counterattack"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": null,
+     "card_view_count": 18760,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 6,
+     "book_id": "42000038174",
+     "title": "The Tiny Boss, Tiny Beast King",
+     "blurb": "Four-year-old Ruby can understand animals and use her touch to heal them and bring new life. When struggling zoo director Clara shelters her from the rain, Ruby sets out to save Clara's zoo from greedy rivals. Her miracles draw the attention of the powerful Hawke family, who recognize clues to their missing daughter. With a loyal army of animals at her side, Ruby must expose the people stealing Clara's future and discover the family she never knew she had.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038174/42000038174.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Fantasy"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 52,
+     "rating": null,
+     "card_view_count": 14597,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "home-1269",
+   "name": "当前热播",
+   "chart": false,
+   "fetched_at": "2026-12-19T10:14:20.518Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "41000100669",
+     "title": "Revenge Marriage Sweet Love",
+     "blurb": "Cate's sister Rebecca had not only stolen her boyfriend Ethan, but had also stripped her of her inheritance. Fueled by desire for revenge, a drunken Cate impulsively decided to seduce Ethan's handsome uncle, Shaun, who later was ignited by Cate and fell madly in love despite his cold demeanor. However, when they both realized Shaun was mistaken as Ethan's uncle, Shaun realized that she initially approached him only for revenge against Ethan, putting their love to the test. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100669/41000100669.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "True Love",
+      "Marriage Before Love",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 48,
+     "rating": null,
+     "card_view_count": 19169,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000100701",
+     "title": "Rebel in Devil's Shackle",
+     "blurb": "Sold out by someone in dark web, Nina Morgan bumps into mafia lord, Max Luther in the riches’ hunting game. Once an aristocracy, Nina is now dragged into inferno by Max, lost in sweetness and tortures. She finally makes up her mind to leave, but Max confines her no matter how many times she tries. It’s out of love, or of hatred? Overwhelmed by love and forbidden desire, the two hurt each other but simultaneously save each other. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100701/41000100701.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Forced Love",
+      "Revenge"
+     ],
+     "genres": [
+      "Romance",
+      "Toxic Relationship",
+      "Love Triangle"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 88,
+     "rating": null,
+     "card_view_count": 10887,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "41000100855",
+     "title": "The Lovers' Saga",
+     "blurb": "When Carmelia Sanders stepped in for Maeve Turner at the After Hours Club, a twist of fate led her into a night with Asher Lowery. However, Maeve took credit for Carmelia's encounter with Asher.  \r\nAsher woke up and found the pendant that Carmelia had left behind, becoming convinced that Maeve was the daughter of his savior. He deeply adored Maeve and even promised to make her his bride. \r\n",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100855/41000100855.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Modern"
+     ],
+     "genres": [
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 80,
+     "rating": null,
+     "card_view_count": 10115,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 4,
+     "book_id": "41000100832",
+     "title": "She’s the Apple of Their Eye",
+     "blurb": "Emily, the daughter of the illustrious Porter family, had her world upended when she learned she wasn't her parents' biological daughter. When the true Porter family heiress returned to claim her birthright, Emily was kicked out of the family. After rejoining her biological family, she discovered she was the heiress of the nation's wealthiest dynasty. She had five exceptional brothers who showered her with affection, two adoring parents, and a wealthy CEO fiancé. \r\n",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100832/41000100832.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Counterattack",
+      "Sweet Love",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 98,
+     "rating": null,
+     "card_view_count": 11621,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 5,
+     "book_id": "41000100836",
+     "title": "Sweetheart Wife",
+     "blurb": "Four years ago, Queenie Young was framed by Sandy Young and driven abroad by her father. She coincidentally rescued Shane Lawson abroad.Returning home four years later, Queenie found her fiance, Sam Fowler, cheating on her with Sandy. She impulsively married her best friend, Xander Lawson, but Xander took the wrong ID card because he was drunk. They accidentally registered Queenie's marriage with the male lead, Shane.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100836/41000100836.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Revenge"
+     ],
+     "genres": [
+      "Sweet Love",
+      "Comeback",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 95,
+     "rating": null,
+     "card_view_count": 17889,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 6,
+     "book_id": "41000100714",
+     "title": "Profit Prophecy",
+     "blurb": "They say the chances of winning the lottery are the same as getting struck by lightning. So it'd be nut and absurd to have both happen to you, right? You're broke. You're abandoned. You're kicked out of your girl's house by her all-about-political image father. You've reached rock bottom. Lightning strikes. You are different now. You're gonna make all rich, spoiled folks respect you, envy you, or even better, fear you.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100714/41000100714.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Modern",
+      "The Chosen One"
+     ],
+     "genres": [
+      "Underdog Rise",
+      "Fantasy",
+      "Super Power",
+      "Sudden Wealth"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 60,
+     "rating": null,
+     "card_view_count": 18857,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "home-1270",
+   "name": "精彩剧集",
+   "chart": false,
+   "fetched_at": "2026-12-19T10:14:20.518Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "41000101854",
+     "title": "Flash Marriage with My Werewolf Husband",
+     "blurb": "To escape her abusive stepfather, Lisa takes the offer from a law firm in New York, where she unexpectedly flash-marries her boss. As she juggles work, she wants to bring the werewolf who once attacked her to justice, her boss becomes more and more suspicious… Caught between his mounting suspicion and her undeniable attraction to him, Lisa struggles with her next move.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101854/41000101854.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Forced Love"
+     ],
+     "genres": [
+      "Romance",
+      "Werewolf",
+      "Wealthy",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 74,
+     "rating": null,
+     "card_view_count": 12707,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000100424",
+     "title": "Jude's Sweet Pursuit",
+     "blurb": "Chelsea Swanson and Jude Lewis have been married for three years, but not many knew about it. \r\nDuring the day, she was his employee, satisfying his every whim. At night, she was the President's wife, lying in a custom-made sofa designed by Jude in his mansion, and playing with his dog.\r\nHowever, only he could lord her around. If anyone were to humiliate or bully her, he would stand up for her and crush them to pieces...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100424/41000100424.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "Romance",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 88,
+     "rating": null,
+     "card_view_count": 13505,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "41000100423",
+     "title": "From Substitute Bride to Beloved Wife",
+     "blurb": "Mabel was originally the daughter of the wealthy Grant family. However, her happy family was torn apart when she was eight. Since then, her days were hard and challenging. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100423/41000100423.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Romance",
+      "Sweet Love",
+      "Marriage",
+      "Contract Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 100,
+     "rating": null,
+     "card_view_count": 19136,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 4,
+     "book_id": "41000100377",
+     "title": "Kim Is Mission Impossible",
+     "blurb": "Kimberly and Darren, never having met even once, had been married for three years. Few people knew of their marriage. One night, she accidentally entered the wrong room and had a wild night with a man she thought was a stranger. The next day, she left behind ten dollars for the man and ran away, not knowing that he was actually her husband. Upon returning to her work, Kimberly was surprised that the new CEO was the man from her wild night...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100377/41000100377.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "Romance",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 100,
+     "rating": null,
+     "card_view_count": 17757,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 5,
+     "book_id": "41000100376",
+     "title": "Henry's Imprisoned Wife",
+     "blurb": "Henry Saber's wife finds herself imprisoned—literally—and tortured by his own hands, leading her to give up on their relationship and leave him. However, Henry refuses to let her go, declaring that if she chose to stay by his side, she will stay with him for the rest of her life...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100376/41000100376.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Billionaire",
+      "Forced Love"
+     ],
+     "genres": [
+      "Destiny",
+      "Romance",
+      "Twisted",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 98,
+     "rating": null,
+     "card_view_count": 10328,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 6,
+     "book_id": "41000100403",
+     "title": "Hooked On You",
+     "blurb": "Nathan Young, the wealthiest man in Delphville, lost his fiancée in a car crash. The perpetrator, Emily Cohen, who was once a famous lawyer, was sentenced to three years in prison. When she got out, she became a street sweeper in destitution and got mixed up with Nathan by accident. She knelt on the floor begging him, \"Nathan, have mercy.\" Nathan merely snickered, \"Emily, I'm never going to let you go.\" They say that Nathan is cold-hearted, but he doted on Emily. By a twi",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100403/41000100403.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Forced Love",
+      "Revenge"
+     ],
+     "genres": [
+      "Destiny",
+      "Romance",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 55,
+     "rating": null,
+     "card_view_count": 10333,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "trending",
+   "name": "Trending",
+   "chart": true,
+   "fetched_at": "2026-12-19T10:14:20.519Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "41000100669",
+     "title": "Revenge Marriage Sweet Love",
+     "blurb": "Cate's sister Rebecca had not only stolen her boyfriend Ethan, but had also stripped her of her inheritance. Fueled by desire for revenge, a drunken Cate impulsively decided to seduce Ethan's handsome uncle, Shaun, who later was ignited by Cate and fell madly in love despite his cold demeanor. However, when they both realized Shaun was mistaken as Ethan's uncle, Shaun realized that she initially approached him only for revenge against Ethan, putting their love to the test. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100669/41000100669.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "True Love",
+      "Marriage Before Love",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 48,
+     "rating": 8.4,
+     "card_view_count": 19169,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000100701",
+     "title": "Rebel in Devil's Shackle",
+     "blurb": "Sold out by someone in dark web, Nina Morgan bumps into mafia lord, Max Luther in the riches’ hunting game. Once an aristocracy, Nina is now dragged into inferno by Max, lost in sweetness and tortures. She finally makes up her mind to leave, but Max confines her no matter how many times she tries. It’s out of love, or of hatred? Overwhelmed by love and forbidden desire, the two hurt each other but simultaneously save each other. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100701/41000100701.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Forced Love",
+      "Revenge"
+     ],
+     "genres": [
+      "Romance",
+      "Toxic Relationship",
+      "Love Triangle"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 88,
+     "rating": 9.7,
+     "card_view_count": 10887,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "41000100855",
+     "title": "The Lovers' Saga",
+     "blurb": "When Carmelia Sanders stepped in for Maeve Turner at the After Hours Club, a twist of fate led her into a night with Asher Lowery. However, Maeve took credit for Carmelia's encounter with Asher.  \r\nAsher woke up and found the pendant that Carmelia had left behind, becoming convinced that Maeve was the daughter of his savior. He deeply adored Maeve and even promised to make her his bride. \r\n",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100855/41000100855.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Modern"
+     ],
+     "genres": [
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 80,
+     "rating": 8,
+     "card_view_count": 10115,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 4,
+     "book_id": "41000100832",
+     "title": "She’s the Apple of Their Eye",
+     "blurb": "Emily, the daughter of the illustrious Porter family, had her world upended when she learned she wasn't her parents' biological daughter. When the true Porter family heiress returned to claim her birthright, Emily was kicked out of the family. After rejoining her biological family, she discovered she was the heiress of the nation's wealthiest dynasty. She had five exceptional brothers who showered her with affection, two adoring parents, and a wealthy CEO fiancé. \r\n",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100832/41000100832.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Counterattack",
+      "Sweet Love",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 98,
+     "rating": 7.3,
+     "card_view_count": 11621,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 5,
+     "book_id": "41000100836",
+     "title": "Sweetheart Wife",
+     "blurb": "Four years ago, Queenie Young was framed by Sandy Young and driven abroad by her father. She coincidentally rescued Shane Lawson abroad.Returning home four years later, Queenie found her fiance, Sam Fowler, cheating on her with Sandy. She impulsively married her best friend, Xander Lawson, but Xander took the wrong ID card because he was drunk. They accidentally registered Queenie's marriage with the male lead, Shane.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100836/41000100836.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Revenge"
+     ],
+     "genres": [
+      "Sweet Love",
+      "Comeback",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 95,
+     "rating": 8.5,
+     "card_view_count": 17889,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 6,
+     "book_id": "41000100714",
+     "title": "Profit Prophecy",
+     "blurb": "They say the chances of winning the lottery are the same as getting struck by lightning. So it'd be nut and absurd to have both happen to you, right? You're broke. You're abandoned. You're kicked out of your girl's house by her all-about-political image father. You've reached rock bottom. Lightning strikes. You are different now. You're gonna make all rich, spoiled folks respect you, envy you, or even better, fear you.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100714/41000100714.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Modern",
+      "The Chosen One"
+     ],
+     "genres": [
+      "Underdog Rise",
+      "Fantasy",
+      "Super Power",
+      "Sudden Wealth"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 60,
+     "rating": 8.3,
+     "card_view_count": 18857,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 7,
+     "book_id": "41000104219",
+     "title": "Mafia's Good Girl",
+     "blurb": "Abducted by the mafia king, innocent Bella was forced to sign a contract with him in order to pay for her mother’s surgery. However, this contract that’s worthy of half a million dollars requires much more from Bella than she has ever imagined… The mafia king’s hardcore outer shell is slowly getting softened by Bella, while Bella gradually discovers her true self as well. But is it love, or just Stockholm syndrome?  ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000104219/41000104219.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Forced Love",
+      "Revenge"
+     ],
+     "genres": [
+      "Romance",
+      "Mafia"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 61,
+     "rating": 9.9,
+     "card_view_count": 17542,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 8,
+     "book_id": "41000106089",
+     "title": "Spoiled by Four Billionaires",
+     "blurb": "Yvonne, who had no family of her own, financially supported her boyfriend Josh through his college years. However, once Josh found success, he left her for Clair, a woman with deep pockets. Together, Josh and Clair made Yvonne's life miserable, not realizing that Yvonne was actually a lost daughter of the wealthy Hoffman family. When her three powerful brothers and her fiancé finally located her, they rallied to her side to help her exact revenge on Josh.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000106089/41000106089.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Romance",
+      "Billionaire",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 54,
+     "rating": 7.5,
+     "card_view_count": 17180,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 9,
+     "book_id": "41000107757",
+     "title": "How to Divorce a Billionaire",
+     "blurb": "A female lawyer is unexpectedly hired by her estranged billionaire husband to be his divorce attorney. Amidst a series of misunderstandings, they rediscover their feelings for each other.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107757/41000107757.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Second Chance",
+      "Love After Marriage"
+     ],
+     "genres": [
+      "Romance",
+      "Billionaire",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 60,
+     "rating": 8.6,
+     "card_view_count": 18851,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 10,
+     "book_id": "41000107542",
+     "title": "The Best Mistake Ever",
+     "blurb": "A nerdy but smart girl, NIA, has a one night stand with billion-dollar fashion empire\r\nOwner, JAMES, and he mistakes Nia’s best friend, SELINE, for the girl he found\r\nhimself infatuated and had relations with. As Seline and Nia serve as his first and\r\nsecond assistant, the web of friendship and love gets beyond entangled…",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107542/41000107542.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Billionaire",
+      "Love Triangle"
+     ],
+     "genres": [
+      "Betrayal",
+      "Misunderstanding",
+      "Love Triangle"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 57,
+     "rating": 9.6,
+     "card_view_count": 18549,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 11,
+     "book_id": "41000107274",
+     "title": "Waking Up Married To My Crush!",
+     "blurb": "Jasmine awoke to find herself married her college crush Patrick – who is both handsome and wealthy! Yet, she quickly discovers that her marriage is sinking. A tragic accident had damaged her brain, erased the last few years of her life, trapping her at the age of 21. Determined not to spend her 25th year as a love-struck, subservient wife, Jasmine decides to reclaim her sparkle. This transformation gives Patrick a new perspective on Jasmine, he starts to fall in love with her",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107274/41000107274.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Second Chance",
+      "Billionaire"
+     ],
+     "genres": [
+      "Romance",
+      "Billionaire",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 62,
+     "rating": 9.8,
+     "card_view_count": 17009,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 12,
+     "book_id": "41000105195",
+     "title": "Harvest of Ambition: A CEO's Odyssey",
+     "blurb": "After five years of working hard in the city, Derek Larsen becomes the CEO of Gilmore Group and orders the acquisition of all unsold vegetables in Ashville. Unexpectedly, his actions are met with doubt and mockery from his family and acquaintances instead of appreciation. His wife, Nina Hart, arrives to meet him in her secret lover, Simon Hall’s, car and claims that the acquisition is Simon’s deed. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105195/41000105195.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Modern",
+      "Revenge"
+     ],
+     "genres": [
+      "Urban"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 60,
+     "rating": 9,
+     "card_view_count": 12586,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 13,
+     "book_id": "41000100807",
+     "title": "Spoiling My Sweet Wife to Her Core",
+     "blurb": "On the day of the engagement, Anne Miller was framed in a cheating scandal. Her fiance, Shawn Smith, was furious and vowed never to marry Anne. She knew that her pretentious step-sister, Elsa Miller, was the mastermind behind it all. Shawn believed entirely in Elsa's lies. Devastated, Anne died with resentment and regret.A soul of a heroine—who shared the same name as Anne—transmigrated into Anne Miller's body and swore to avenge her.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100807/41000100807.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Strong Female Lead",
+      "Revenge"
+     ],
+     "genres": [
+      "Revenge",
+      "Sweet Love",
+      "Comeback"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 98,
+     "rating": 8.6,
+     "card_view_count": 17213,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 14,
+     "book_id": "41000103781",
+     "title": "Fated to My Cruel CEO",
+     "blurb": "Helen and Algar escaped an orphanage and embarked on separate journeys, with only their hearts connected by a promise that refuses to break. A fated reunion filled with love, secrets and echoes of their past.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103781/41000103781.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Revenge",
+      "Hidden Identity"
+     ],
+     "genres": [
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 57,
+     "rating": 7.4,
+     "card_view_count": 16195,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 15,
+     "book_id": "41000103356",
+     "title": "One Fateful Night with My Boss",
+     "blurb": "After having a one-night stand with an old geezer for money, Anita said goodbye to this cold city and went abroad. Six years later, she comes back with her son and bumps into the legendary CEO, Tristan, who later turns out to be her new boss. Before she knows it, her son starts calling this handsome new boss: “dad”. Could this be fate?",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103356/41000103356.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Single Mom",
+      "Love After Marriage"
+     ],
+     "genres": [
+      "Romance",
+      "Family",
+      "Wealthy"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 56,
+     "rating": 7.8,
+     "card_view_count": 19172,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 16,
+     "book_id": "41000105554",
+     "title": "Mated with My Fiance's Alpha Daddy",
+     "blurb": "Jessie finds herself in a perilous situation where she has been drugged and raped, only to be rescued by Alpha Andrew, who discovers they are mates. However, when Andrew attempts to establish a relationship with Jessie, she claims her engagement to another man.\r\nOn her wedding with Derek, it turns out Andrew is her fiance's dad....\r\nWhere will this \"forbidden love\" manipulated by fate ultimately lead?",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105554/41000105554.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Werewolf",
+      "Forbidden Love"
+     ],
+     "genres": [
+      "Romance",
+      "Forbidden Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 57,
+     "rating": 9.4,
+     "card_view_count": 11664,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 17,
+     "book_id": "41000105193",
+     "title": "After Divorce: I Become Heiress",
+     "blurb": "In order to get rid of her billionaire father’s overwhelming love, Sally hid her real identity as the wealthy heiress and chose to make her own living. Her husband Felix cheats on her. In retaliation, Sally married Aiden in a flash. Unknown to her, Aiden is CEO of Taylor family. After the divorce, Sally chose to reveal her identity but was jeered by Felix and others. Aiden didn’t believe her either. But when would Sally and Aiden know their real identities? ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105193/41000105193.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "Revenge",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 57,
+     "rating": 7.2,
+     "card_view_count": 13138,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 18,
+     "book_id": "41000105199",
+     "title": "One Night to Forever",
+     "blurb": "After a one-night stand with Layla Reed, Miles Zeller takes her snowflake necklace and instructs his men to treat her as his future wife. However, his subordinate mistakenly identifies Lana Reed as Layla, sparking a competition between the real Layla and the impostor for the title of Mrs. Zeller.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105199/41000105199.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Billionaire",
+      "Modern"
+     ],
+     "genres": [
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 62,
+     "rating": 9.9,
+     "card_view_count": 16242,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "must-sees",
+   "name": "Must-sees",
+   "chart": true,
+   "fetched_at": "2026-12-19T10:14:22.270Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "42000036836",
+     "title": "Reborn to Ruin My Fake Daughter",
+     "blurb": "Evelyn, a top Hollywood producer, takes the fall for her adopted daughter, only to be betrayed and left to die. Reborn four years earlier, she vows to expose Claire, reclaim her stolen career, and restore everything to Nora, the biological daughter she once wronged. As family secrets and a long-planned conspiracy emerge, Evelyn and Nora fight through Hollywood’s ruthless world to win back their dignity, dreams, and future.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036836/42000036836.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Family Intrigue"
+     ],
+     "genres": [
+      "Revenge",
+      "Rebirth",
+      "Strong Female Lead",
+      "Comeback"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": 7.7,
+     "card_view_count": 11149,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000119953",
+     "title": "Queen Mom Rules",
+     "blurb": "At her parents' anniversary party, a successful CEO is dismissed as a low-class nobody, her diamond gift is called fake, and she's even banned from the table!",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000119953/41000119953.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Family",
+      "Strong Female Lead",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 63,
+     "rating": 8.1,
+     "card_view_count": 19467,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "42000036897",
+     "title": "He Fell for Me While Wearing My Body",
+     "blurb": "After a kiss swaps the bodies of a bullied scholarship girl and a broke boxer, they must fake a romance to reclaim two cursed pendants. But the rich heir holding the missing half is tied to the boxer's vanished sister—and will kill to bury a school corruption scandal. To expose him, they must risk the bodies they desperately want back.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036897/42000036897.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Student",
+      "Contract Lover"
+     ],
+     "genres": [
+      "Romance"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": 9.2,
+     "card_view_count": 16032,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 4,
+     "book_id": "42000038210",
+     "title": "I Married a Mechanic, He's a Billionaire",
+     "blurb": "Heiress Vivian joins a family reality show, where her stepsister Leah secretly swaps the draw cards to pair her with Trevor, a mechanic from the slums, hoping to make her an online laughingstock. Having foreseen his rise as a battery genius and his tragic death, Vivian chooses to marry him. She funds his research and supports his gifted siblings. Together, they expose the Thorne family's plot to steal his patent, rewrite their fate, and find true love.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038210/42000038210.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Intrigue",
+      "Destined Love"
+     ],
+     "genres": [
+      "Romance",
+      "Marriage Before Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": 8.9,
+     "card_view_count": 12557,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 5,
+     "book_id": "42000036912",
+     "title": "My Sister-in-Law Scorned Me, So I Dethroned My Brother",
+     "blurb": "Elowen, the Elven King's only daughter, is betrayed by her eldest brother Kaelen when his fiancée Morwen abuses her and plots to marry her off to an elderly Goblin King. Furious, her father comes to her rescue and strips Kaelen of his crown. Morwen then uses her unborn child to rally the Council against the King. Elowen exposes Morwen's affair with a stablehand and her pregnancy scheme, before choosing her loyal seventh brother Orion as the new Crown Prince.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036912/42000036912.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Strong Female Lead",
+      "Revenge"
+     ],
+     "genres": [
+      "Fantasy",
+      "Betrayal",
+      "Counterattack"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": 9,
+     "card_view_count": 18760,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 6,
+     "book_id": "42000038174",
+     "title": "The Tiny Boss, Tiny Beast King",
+     "blurb": "Four-year-old Ruby can understand animals and use her touch to heal them and bring new life. When struggling zoo director Clara shelters her from the rain, Ruby sets out to save Clara's zoo from greedy rivals. Her miracles draw the attention of the powerful Hawke family, who recognize clues to their missing daughter. With a loyal army of animals at her side, Ruby must expose the people stealing Clara's future and discover the family she never knew she had.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038174/42000038174.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Fantasy"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 52,
+     "rating": 8.9,
+     "card_view_count": 14597,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 7,
+     "book_id": "42000036902",
+     "title": "Mommy, Daddy Is The Crown Prince!",
+     "blurb": "Desperate to find a loving mother, Princess Mia disguises herself as a poor girl and meets Raina, a hardworking single mom who cares more about family than money. Touched by her kindness, Mia brings Raina home to meet her father, Adrian, the Crown Prince of Valoria. To test whether Raina truly loves him, Adrian pretends to be a broke palace gardener. But as their romance blossoms, Raina's scheming ex-husband threatens their newfound happiness.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036902/42000036902.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Single Mom"
+     ],
+     "genres": [
+      "Sweet Love",
+      "Concealed Identity"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": 8,
+     "card_view_count": 15027,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 8,
+     "book_id": "41000100296",
+     "title": "The Inimitable Grand Duke",
+     "blurb": "He is the supreme Grand Duke, a powerful leader with the world at his command. With his return to the South Valley, he has taken up the mantle of bodyguard to the gorgeous company President. Watch as he conjures miraculous wealth while stomping through all the nobodies that dare stand in his way. There's a new sheriff in town — let's see who gets the last laugh!",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100296/41000100296.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "War God",
+      "Divine Tycoon"
+     ],
+     "genres": [
+      "Betrayal",
+      "Urban",
+      "Revenge"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 96,
+     "rating": 8.8,
+     "card_view_count": 19566,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 9,
+     "book_id": "41000100297",
+     "title": "Xander's Golden Era",
+     "blurb": "After he was tragically murdered, Xander Lewis, a top entrepreneur, was sent back in time to the beginning of the millennium! Dusting himself off and getting back on his feet, he welcomes his very own golden era!",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100297/41000100297.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Time Travel",
+      "Rebirth"
+     ],
+     "genres": [
+      "Popular",
+      "Urban",
+      "CEO",
+      "Counterattack"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 100,
+     "rating": 9.7,
+     "card_view_count": 12299,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 10,
+     "book_id": "41000100331",
+     "title": "The Holy Joy King ",
+     "blurb": "An evil scheme brought tragedy upon all eighteen members of the Hoffman family ten years ago. Noah Hoffman had fallen off a cliff then, before being rescued by a grandmaster who taught him all that he knew. He yields the courage to enter the North army, starting from the lowest of ranks and eventually rising up to become a legendaryconqueror of the battlefield named the Holy Joy King! Ten years later, he returns to the city under a new alias Liam Holland, out for payback in w",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100331/41000100331.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "War God",
+      "Modern"
+     ],
+     "genres": [
+      "Urban",
+      "Revenge",
+      "Fantasy",
+      "Mystery"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 107,
+     "rating": 7.3,
+     "card_view_count": 13350,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 11,
+     "book_id": "41000100375",
+     "title": "Ultimate Food Deliveryman",
+     "blurb": "He was once the revered master of the Sky Medical Palace, respected by all. Obeying the orders of his master, he pretended to be a food deliveryman and married into the Lewis family for a year. In this duration, he plowed through countless side eyes and now... His one year duration is up—it is time to turn the tables around!",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100375/41000100375.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Son-in-Law",
+      "Divine Tycoon"
+     ],
+     "genres": [
+      "Urban",
+      "Twisted",
+      "Trending",
+      "Revenge"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 103,
+     "rating": 7.8,
+     "card_view_count": 18062,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 12,
+     "book_id": "42000036831",
+     "title": "That Beggar Is the Thunder Lord",
+     "blurb": "Once hailed as the Child of Prophecy, Ion was branded powerless, betrayed by his own family, and left for dead. Ten years later, he returns disguised as a lowly beggar, hiding a terrifying secret: he wields the divine thunder of Zeus himself. As his enemies rise to power and his father suffers under a cruel curse, Ion is ready to unleash his wrath. But when his true identity is revealed, who will survive his vengeance?",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036831/42000036831.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Tough Guy",
+      "Comeback Story"
+     ],
+     "genres": [
+      "Secret Identity",
+      "Fantasy"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 60,
+     "rating": 8.7,
+     "card_view_count": 17534,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 13,
+     "book_id": "42000036909",
+     "title": "Mess with Me? My Baby Is a Lucky Charm!",
+     "blurb": "Slave maid Nina falls in love with the Roman nobleman Claire and becomes pregnant, only to be ruthlessly cast out by him and the vicious Amelia. In her darkest hour, the God of Fortune reincarnates as Nina's child, using boundless divine power to help her rewrite her destiny. Rising from nothing to overnight fame, Nina steadily paves her way to becoming the wealthiest person in Rome, ultimately forcing the abusers who once humiliated her to their knees to beg for mercy.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036909/42000036909.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Single Mom",
+      "Historical"
+     ],
+     "genres": [
+      "Fantasy"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 50,
+     "rating": 8.8,
+     "card_view_count": 13192,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 14,
+     "book_id": "42000036901",
+     "title": "The Beggar Vampire King",
+     "blurb": "Reis, the mightiest vampire, roams as a ragged beggar. Betrayed and crippled by his kin, he is rescued by a vampire hunter band who mock him as a magicless nobody. When vampire vanguards lay siege to the city and all hope fades, his dormant blood power surges forth. The hunters learn with terror: their scorned beggar is the legendary Vampire Monarch.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036901/42000036901.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Comeback Story",
+      "A Nobody"
+     ],
+     "genres": [
+      "Secret Identity"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 50,
+     "rating": 10,
+     "card_view_count": 11035,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 15,
+     "book_id": "42000036900",
+     "title": "Wasteland: My Driver Is a Hidden Ranger",
+     "blurb": "Five years after the legendary Desert Ranger vanished, a drifter named John takes a fifty-kilo gold job escorting heiress Ella Hodgman across the Death Sands to Sector 23. Hunted from all sides, the pair slowly learn to trust each other. When the road ends at an impassable canyon and Ella is taken at gunpoint, John must do the one thing he swore never to do again: bring the Desert Ranger back. He risks everything to save her—and finish the journey they started together.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036900/42000036900.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Tough Guy",
+      "Comeback Story"
+     ],
+     "genres": [
+      "Secret Identity",
+      "Super Power",
+      "Mystery"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 50,
+     "rating": 9.6,
+     "card_view_count": 17330,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 16,
+     "book_id": "41000100374",
+     "title": "Never Too Late for Love",
+     "blurb": "A daughter of a wealthy family was swapped out at birth. From then on, she had been on the receiving end of bullying and malicious schemes until a rich, young man came along and showered her with love.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100374/41000100374.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Revenge",
+      "Destined Love"
+     ],
+     "genres": [
+      "Destiny",
+      "Romance",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 101,
+     "rating": 8.6,
+     "card_view_count": 10438,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 17,
+     "book_id": "41000105764",
+     "title": "Love The Way You Lie",
+     "blurb": "Molly’s sister didn’t just swipe her boyfriend Connor—she also snatched her inheritance, leaving Molly high and dry. Fueled by alcohol and vengeance, Molly hatches a wild plan: seduce Connor’s attractive uncle, Adrian. Little does she know, her half-baked scheme works a little too well, because Adrian soon finds himself head over heels for Molly. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105764/41000105764.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Revenge"
+     ],
+     "genres": [
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 59,
+     "rating": 8.3,
+     "card_view_count": 18185,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 18,
+     "book_id": "41000104560",
+     "title": "Years of Dedication: Her Path to Glory",
+     "blurb": "In the pressure-cooker town of Cluville, college entrance exam results are a matter of life and death—socially, that is. On announcement day, rumors swirl around Dave and Sue Cole. Sue's results are shrouded in secrecy, sparking whispers and scorn from the judgmental villagers. But what if Sue's hidden score holds a truth that could shatter expectations and send shockwaves across the nation? ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000104560/41000104560.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Strong Female Lead",
+      "Hidden Identity"
+     ],
+     "genres": [
+      "True Love",
+      "Family"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 80,
+     "rating": 8.5,
+     "card_view_count": 13238,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "hidden-gems",
+   "name": "Hidden Gems",
+   "chart": false,
+   "fetched_at": "2026-12-19T10:14:24.021Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "41000101854",
+     "title": "Flash Marriage with My Werewolf Husband",
+     "blurb": "To escape her abusive stepfather, Lisa takes the offer from a law firm in New York, where she unexpectedly flash-marries her boss. As she juggles work, she wants to bring the werewolf who once attacked her to justice, her boss becomes more and more suspicious… Caught between his mounting suspicion and her undeniable attraction to him, Lisa struggles with her next move.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101854/41000101854.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Forced Love"
+     ],
+     "genres": [
+      "Romance",
+      "Werewolf",
+      "Wealthy",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 74,
+     "rating": 8.3,
+     "card_view_count": 12707,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 2,
+     "book_id": "41000100424",
+     "title": "Jude's Sweet Pursuit",
+     "blurb": "Chelsea Swanson and Jude Lewis have been married for three years, but not many knew about it. \r\nDuring the day, she was his employee, satisfying his every whim. At night, she was the President's wife, lying in a custom-made sofa designed by Jude in his mansion, and playing with his dog.\r\nHowever, only he could lord her around. If anyone were to humiliate or bully her, he would stand up for her and crush them to pieces...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100424/41000100424.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "Romance",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 88,
+     "rating": 9.9,
+     "card_view_count": 13505,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 3,
+     "book_id": "41000100423",
+     "title": "From Substitute Bride to Beloved Wife",
+     "blurb": "Mabel was originally the daughter of the wealthy Grant family. However, her happy family was torn apart when she was eight. Since then, her days were hard and challenging. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100423/41000100423.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Romance",
+      "Sweet Love",
+      "Marriage",
+      "Contract Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 100,
+     "rating": 9.9,
+     "card_view_count": 19136,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 4,
+     "book_id": "41000100377",
+     "title": "Kim Is Mission Impossible",
+     "blurb": "Kimberly and Darren, never having met even once, had been married for three years. Few people knew of their marriage. One night, she accidentally entered the wrong room and had a wild night with a man she thought was a stranger. The next day, she left behind ten dollars for the man and ran away, not knowing that he was actually her husband. Upon returning to her work, Kimberly was surprised that the new CEO was the man from her wild night...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100377/41000100377.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "Romance",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 100,
+     "rating": 9.9,
+     "card_view_count": 17757,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 5,
+     "book_id": "41000100376",
+     "title": "Henry's Imprisoned Wife",
+     "blurb": "Henry Saber's wife finds herself imprisoned—literally—and tortured by his own hands, leading her to give up on their relationship and leave him. However, Henry refuses to let her go, declaring that if she chose to stay by his side, she will stay with him for the rest of her life...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100376/41000100376.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Billionaire",
+      "Forced Love"
+     ],
+     "genres": [
+      "Destiny",
+      "Romance",
+      "Twisted",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 98,
+     "rating": 9.9,
+     "card_view_count": 10328,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 6,
+     "book_id": "41000100403",
+     "title": "Hooked On You",
+     "blurb": "Nathan Young, the wealthiest man in Delphville, lost his fiancée in a car crash. The perpetrator, Emily Cohen, who was once a famous lawyer, was sentenced to three years in prison. When she got out, she became a street sweeper in destitution and got mixed up with Nathan by accident. She knelt on the floor begging him, \"Nathan, have mercy.\" Nathan merely snickered, \"Emily, I'm never going to let you go.\" They say that Nathan is cold-hearted, but he doted on Emily. By a twi",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100403/41000100403.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Forced Love",
+      "Revenge"
+     ],
+     "genres": [
+      "Destiny",
+      "Romance",
+      "Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 55,
+     "rating": 10,
+     "card_view_count": 10333,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 7,
+     "book_id": "41000103356",
+     "title": "One Fateful Night with My Boss",
+     "blurb": "After having a one-night stand with an old geezer for money, Anita said goodbye to this cold city and went abroad. Six years later, she comes back with her son and bumps into the legendary CEO, Tristan, who later turns out to be her new boss. Before she knows it, her son starts calling this handsome new boss: “dad”. Could this be fate?",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103356/41000103356.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Single Mom",
+      "Love After Marriage"
+     ],
+     "genres": [
+      "Romance",
+      "Family",
+      "Wealthy"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 56,
+     "rating": 7.8,
+     "card_view_count": 19172,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 8,
+     "book_id": "41000102472",
+     "title": "Fortunes Unveiled: My Husband Is a Big Shot",
+     "blurb": "On the first day of Chinese New Year, Jay Wade pays a visit to his wife's family, only to be ill-treated with contempt. Little do they know that Jay is, in fact, the chairman of Win Corp, one of the top ten companies in the world.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102472/41000102472.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Modern",
+      "Family Intrigue"
+     ],
+     "genres": [
+      "Urban",
+      "Divine Tycoon"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 89,
+     "rating": 8.3,
+     "card_view_count": 14401,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 9,
+     "book_id": "41000102849",
+     "title": "The Unrivaled Overlord",
+     "blurb": "Theo Larsen, alias the Overlord, commands a Wolf Army of a million strong. Shrouding his identity, he ties the knot with Sarah Welsh, the daughter of the prosperous Welsh family, securing the future of Glory Group before ascending to the pinnacle of his life.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102849/41000102849.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "War God",
+      "Modern"
+     ],
+     "genres": [
+      "Urban"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 93,
+     "rating": 7.4,
+     "card_view_count": 12866,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 10,
+     "book_id": "41000102839",
+     "title": "A Breath Away From Forever",
+     "blurb": "Five years ago, Callista Summers rescued Jeremiah Fuller when he was drugged. She then pursued her career abroad, driven by her initial self-doubt as a housekeeper. Over time, Callista became a renowned designer and a devoted mother to her son, Scotty Fuller. When she learns of Jeremiah’s kidney failure, she selflessly returns to donate her kidney, saving him once more. However, misunderstandings breed animosity between them.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102839/41000102839.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Second Chance",
+      "Single Mom"
+     ],
+     "genres": [
+      "Counterattack",
+      "Bitter Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 104,
+     "rating": 7.7,
+     "card_view_count": 10040,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 11,
+     "book_id": "41000102810",
+     "title": "Return of the Dominant Queen",
+     "blurb": "Layla Moore, formerly the second-in-command at Seradel Palace, moved to Redville with her daughter, Clara Moore. Six months ago, Clara married Harry Chase, who has subjected her to abuse and violence. Not only is Harry a poor husband, but he also conspires with a bandit named Michael Kane for personal gain. As word of their schemes spreads, Layla returns to Seradel, reclaiming her throne as queen to save her daughter and thwart Michael's conspiracy once and for all.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102810/41000102810.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Strong Female Lead",
+      "Single Mom"
+     ],
+     "genres": [
+      "Avenge"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 65,
+     "rating": 7.8,
+     "card_view_count": 10490,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 12,
+     "book_id": "41000103437",
+     "title": "CEO’s Substitute Wife",
+     "blurb": "Framed and abandoned, Alice, the adopted daughter of the influential Dunn family, faced a relentless betrayal. Ariel, her long-lost twin, who walks in as Alice to seek vengeance. With the enigmatic Vincent by her side, Ariel navigates a treacherous path of deceit and danger. As their quest for retribution unfolds, dark secrets emerge, blurring the line between ally and enemy.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103437/41000103437.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Strong Female Lead",
+      "Revenge"
+     ],
+     "genres": [
+      "Revenge"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 60,
+     "rating": 9.3,
+     "card_view_count": 15534,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 13,
+     "book_id": "41000103670",
+     "title": "Trails of Hope: His Journey Back Home",
+     "blurb": "Theo Levy lost contact with his parents 20 years ago due to a car accident. Fortunately, he was adopted by the chairman of Boyd Group, who raised him into the man he is today. Now that he has finally returned to his hometown, he swears to find his biological parents with the pendant he has.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103670/41000103670.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Family Bonds",
+      "Modern"
+     ],
+     "genres": [
+      "Urban"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 88,
+     "rating": 7.9,
+     "card_view_count": 17678,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 14,
+     "book_id": "41000104494",
+     "title": "Love's Detour to Destiny",
+     "blurb": "Mia Cole has been married to Joe Holt for three years when she catches him in bed with Sue Cole on the day of their third wedding anniversary. After seeking a divorce, Mia reclaims her title as the founder of MY Corp and overcomes Sue, resolving the misunderstandings between herself and Joe. Having gone through thick and thin together, they finally end up as a happy couple.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000104494/41000104494.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Second Chance",
+      "Love After Marriage"
+     ],
+     "genres": [
+      "Sweet Love",
+      "CEO"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 85,
+     "rating": 8.9,
+     "card_view_count": 15305,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 15,
+     "book_id": "41000100669",
+     "title": "Revenge Marriage Sweet Love",
+     "blurb": "Cate's sister Rebecca had not only stolen her boyfriend Ethan, but had also stripped her of her inheritance. Fueled by desire for revenge, a drunken Cate impulsively decided to seduce Ethan's handsome uncle, Shaun, who later was ignited by Cate and fell madly in love despite his cold demeanor. However, when they both realized Shaun was mistaken as Ethan's uncle, Shaun realized that she initially approached him only for revenge against Ethan, putting their love to the test. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100669/41000100669.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "True Love",
+      "Marriage Before Love",
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 48,
+     "rating": 8.4,
+     "card_view_count": 19169,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 16,
+     "book_id": "41000102880",
+     "title": "The Deal with Love",
+     "blurb": "Katherine, a single girl with no intimate relationship, gets knocked up to her own surprise, like Virgin Marry. Right upon she gets informed of the pregnancy, her CEO Felix's fiancée jumps out claiming that the mysterious father of the baby is Katherine’s boss, Felix Morgan. However, Mr. Morgan seems to have no clue nor interest in this unexpected baby…",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102880/41000102880.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Billionaire",
+      "Forced Love"
+     ],
+     "genres": [
+      "Romance",
+      "Contract Marriage"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 51,
+     "rating": 8.2,
+     "card_view_count": 13440,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 17,
+     "book_id": "41000102982",
+     "title": "I Wish It Were You",
+     "blurb": "Bound by a family alliance, Isabel found herself reluctantly married to a stranger named Jared. Despite being wed for a year, their encounters were so scarce they could barely recall each other's faces. As Isabel navigated her new life at work, she unexpectedly fell deeply for her boss—the billionaire Lorenzo Bellini. Through a series of jaw-dropping twists, Isabel was stunned to discover that the captivating Lorenzo was, in fact, her husband Jared in name...",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102982/41000102982.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Love After Marriage",
+      "Billionaire"
+     ],
+     "genres": [
+      "Sweet Love"
+     ],
+     "audience": "F-Drama",
+     "episode_count": 78,
+     "rating": 8.2,
+     "card_view_count": 16349,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    },
+    {
+     "rank": 18,
+     "book_id": "41000103524",
+     "title": "Fortunes Unveiled: My Husband Is a Big Shot（DUBBED）",
+     "blurb": "On the first day of Chinese New Year, Jay Wade pays a visit to his wife's family, only to be ill-treated with contempt. Little do they know that Jay is, in fact, the chairman of Win Corp, one of the top ten companies in the world.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103524/41000103524.jpg@w=240&h=400",
+     "author": "Webfic",
+     "tags": [
+      "Modern",
+      "Revenge"
+     ],
+     "genres": [
+      "Urban",
+      "Divine Tycoon"
+     ],
+     "audience": "M-Drama",
+     "episode_count": 89,
+     "rating": 7.4,
+     "card_view_count": 18956,
+     "follow_count": null,
+     "shelf_time": null,
+     "status": "Completed",
+     "free": null,
+     "language": null
+    }
+   ]
+  },
+  {
+   "list": "newest",
+   "name": "New on DramaBox",
+   "chart": false,
+   "fetched_at": "2026-12-19T10:14:26.650Z",
+   "books": [
+    {
+     "rank": 1,
+     "book_id": "42000039235",
+     "title": "I Raised His Mistress's Son—Never Again!",
+     "blurb": "Reborn, Victoria remembers how Ryan’s “adopted” baby—his mistress Emily’s son—destroyed her life. This time, she refuses to raise him and leaves the baby at Emily’s door. But Ryan secretly used her ID to make her the legal adoptive mother. When the baby is hospitalized, he and Emily pressure her to sign treatment forms. Victoria finally says no—and exposes Emily’s lie about never seeing the baby. What else is Ryan hiding?",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039235/42000039235.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Second Chance",
+      "Revenge"
+     ],
+     "genres": [
+      "Revenge"
+     ],
+     "audience": null,
+     "episode_count": 40,
+     "rating": 7.5,
+     "card_view_count": null,
+     "follow_count": 1175,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 2,
+     "book_id": "42000039213",
+     "title": "The Heiress You Can't Have",
+     "blurb": "Audrey, a wealthy heiress, goes undercover as an intern to evaluate her boyfriend Ryan, only to uncover his infidelity and corruption. Humiliated by Ryan and his mistress, Audrey fights back. With the support of her powerful father and billionaire grandfather, she exposes their schemes, brings her enemies to justice, and ultimately leaves her painful past behind to find true love and happiness.Audrey, a wealthy heiress, goes undercover as an intern to evaluate her boyfriend R",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039213/42000039213.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Romance"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 7.4,
+     "card_view_count": null,
+     "follow_count": 1336,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 3,
+     "book_id": "42000039151",
+     "title": "Betrayed and Fired, I Became the Fish King",
+     "blurb": "After three years at sea, Ethan Reed is robbed, beaten, and blacklisted by his ruthless boss. His fiancée is forced to marry another man. With a rusted icebreaker and his late father's secret sea chart, Ethan dares to cross Devil's Reef for the legendary Golden Bay. One impossible catch makes him Alaska's new Fish King—but a $50 million pirate wreck holds a deadly secret. Now his former boss is hunting him, unaware Ethan is closing in on the truth behind his parents' deaths.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039151/42000039151.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Tough Guy",
+      "A Nobody"
+     ],
+     "genres": [
+      "Underdog Rise",
+      "Revenge"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 8.4,
+     "card_view_count": null,
+     "follow_count": 1067,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 4,
+     "book_id": "42000039182",
+     "title": "The Beast Kings' Favorite Vet",
+     "blurb": "To pay for his mom's million-dollar surgery, city vet Leo takes a mysterious job at a remote rescue station on Mount Olympus. His new patients are a bear cub, a fawn, an eagle, a rabbit, and a tiny snake. He has no idea they're the Five Beast Kings in disguise. Leo thinks they need his protection. When he's dragged into the Underworld, the gods are about to find out who really needs protecting.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039182/42000039182.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "The Chosen One",
+      "Group Pampering"
+     ],
+     "genres": [
+      "Fantasy"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 9,
+     "card_view_count": null,
+     "follow_count": 1106,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 5,
+     "book_id": "42000039005",
+     "title": "I'm Really Not the Supreme Archmage",
+     "blurb": "Allen Walker thinks he's hopeless at magic. With Chloe Stuart by his side, he saves a magic academy from the Dark Archmage and discovers he's the world's only supreme archmage.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039005/42000039005.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Level-Up",
+      "A Nobody"
+     ],
+     "genres": [
+      "Secret Identity",
+      "Fantasy"
+     ],
+     "audience": null,
+     "episode_count": 51,
+     "rating": 7.9,
+     "card_view_count": null,
+     "follow_count": 3328,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 6,
+     "book_id": "42000039159",
+     "title": "Flash-Married Unconscious Don, But His Kids Adore Me",
+     "blurb": "After serving eight years in prison for her son's crime, Clara is abandoned by her husband and son. At fifty, she enters a contract marriage with Alexander, a feared Mafia don who has been unresponsive for five years. With her nursing skills and fearless attitude, she wins over his rebellious children and helps him wake up. Now her old family wants her back, but the new matriarch has other plans.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039159/42000039159.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Family Bonds",
+      "Single Dad"
+     ],
+     "genres": [
+      "Family",
+      "Marriage Before Love",
+      "Counterattack",
+      "Strong Female Lead",
+      "Contract Marriage"
+     ],
+     "audience": null,
+     "episode_count": 51,
+     "rating": 9.9,
+     "card_view_count": null,
+     "follow_count": 1482,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 7,
+     "book_id": "42000038925",
+     "title": "The Secret Twins of the Mafia Boss",
+     "blurb": "Single mother and nurse Iris has searched seven years for the twin son lost in a hospital fire. When her son Enzo meets Otto, the silent heir of mafia boss Giovanni Moretti, the identical boys secretly switch places to reunite their parents. As enemies target the family and frame Iris, the truth emerges: Giovanni is their father, Otto is the missing twin, and a family divided by tragedy finally finds love and a second chance.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038925/42000038925.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Family Bonds",
+      "Single Mom"
+     ],
+     "genres": [
+      "Mafia"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 9.7,
+     "card_view_count": null,
+     "follow_count": 2841,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 8,
+     "book_id": "42000039006",
+     "title": "The Magical Campus Sweetheart",
+     "blurb": "Too broke to keep his Chaos affinity daughter alive, the Dark King sends five-year-old Luna to find her mother, the Light Realm's most powerful headmistress. But a scheming professor tricks her away, and she becomes the adored little sister of the realm's poorest academy. Wielding a forbidden magic she must hide, the tiny powerhouse tames monsters and humbles every bully, but each spell brings her closer to death and to a mother who doesn't know she exists.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039006/42000039006.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Family Bonds",
+      "Strong Female Lead"
+     ],
+     "genres": [
+      "Fantasy"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 9.4,
+     "card_view_count": null,
+     "follow_count": 2791,
+     "shelf_time": "2026-12-19 10:00:01",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 9,
+     "book_id": "42000039765",
+     "title": "I Revealed My Royalty, He Lost Everything",
+     "blurb": "Elven Princess Etheline conceals her identity as a rabbit beastkin to marry Sarus, using her royal power to raise the Ford family into Adan City's top power. Yet Sarus cheats with his mistress Viola, letting her and her mother brutally abuse Etheline and her father, Harrison, who are visiting incognito at a victory banquet. At her darkest moment, Etheline summons her childhood friend Lucian, and the Elven Empress descends to save the day. ",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039765/42000039765.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Strong Female Lead",
+      "Revenge"
+     ],
+     "genres": [
+      "Revenge",
+      "Strong Female Lead"
+     ],
+     "audience": null,
+     "episode_count": 46,
+     "rating": 7.2,
+     "card_view_count": null,
+     "follow_count": 627,
+     "shelf_time": "2026-12-19 10:00:00",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 10,
+     "book_id": "42000039240",
+     "title": "10th Anniversary: I Give My Husband to My Bestie",
+     "blurb": "On our tenth anniversary my best friend Maggie fakes terminal cancer and asks to borrow my husband for one last wedding. Last time I refused, and her fake suicide cost me my family and fifteen years. This time I say yes. I hand him over, sign the divorce, and let them destroy each other. Her cancer is a lie, and I hold the proof.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039240/42000039240.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Caught Cheating",
+      "Justice Served"
+     ],
+     "genres": [
+      "Counterattack"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 9.1,
+     "card_view_count": null,
+     "follow_count": 2479,
+     "shelf_time": "2026-12-19 10:00:00",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 11,
+     "book_id": "42000038775",
+     "title": "Godfather's Dark Rose: Fatal Temptation for the President",
+     "blurb": "Cheryl, raised by the ruthless godfather Damian, is the Dark Rose sent to take down President Boris. Sent undercover as a glamorous socialite, she never expects Boris has spent a decade searching for her. His brother, General Cedric assigned to monitor her, also falls under her spell. Caught between the godfather’s control, the president’s love and the general’s quiet obsession, can she escape this deadly game of power?",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038775/42000038775.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Forbidden Love",
+      "Love Triangle"
+     ],
+     "genres": [
+      "Mafia",
+      "Revenge",
+      "Forbidden Love"
+     ],
+     "audience": null,
+     "episode_count": 90,
+     "rating": 9.1,
+     "card_view_count": null,
+     "follow_count": 1516,
+     "shelf_time": "2026-12-19 10:00:00",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    },
+    {
+     "rank": 12,
+     "book_id": "42000039237",
+     "title": "After Leaving Him, I Married His Worst Enemy",
+     "blurb": "When pregnant Olivia Taylor begs for a ride to the hospital, her husband Noah refuses, claiming he's a germaphobe. Then she sees another woman in his passenger seat and discovers the woman is his legal wife. Noah's betrayal costs Olivia everything she thought they had. The man who finally comes to her aid is James Blackwood, Noah's most dangerous rival.",
+     "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039237/42000039237.jpg@w=240&h=400",
+     "author": null,
+     "tags": [
+      "Revenge",
+      "Counterattack"
+     ],
+     "genres": [
+      "Betrayal"
+     ],
+     "audience": null,
+     "episode_count": 50,
+     "rating": 8.5,
+     "card_view_count": null,
+     "follow_count": 3116,
+     "shelf_time": "2026-12-19 10:00:00",
+     "status": "Completed",
+     "free": 1,
+     "language": "ENGLISH"
+    }
+   ]
+  }
+ ],
+ "detail_coverage": {
+  "requested": 66,
+  "cap": 120,
+  "fetched": 66,
+  "failed": 0
+ },
+ "detail_failures": [],
+ "details": [
+  {
+   "book_id": "41000105284",
+   "title": "Whirlwind Vows: The Storm of Love",
+   "blurb": "After her father ends up in a vegetative state, Sophie Lush is tricked by her stepmother and stepsister into sleeping with a stranger, then kicked out of her home. To pay for her father’s medical bills, she sells the ring left behind by the stranger, not knowing that he is Colin Reid, the CEO of Mirage Corp. Unbeknownst to her, Colin searches for her for years but fails to track her down. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105284/41000105284.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Second Chance",
+    "Billionaire"
+   ],
+   "genres": [
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 99,
+   "rating": null,
+   "card_view_count": 22765213,
+   "follow_count": 485249,
+   "shelf_time": "2024-08-13 11:48:45",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:28.397Z",
+   "view_count": 22765213,
+   "chapters_listed": 99,
+   "avg_episode_s": 87,
+   "paid_start": 11,
+   "languages": [
+    "de",
+    "vi",
+    "ko",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000119953",
+   "title": "Queen Mom Rules",
+   "blurb": "At her parents' anniversary party, a successful CEO is dismissed as a low-class nobody, her diamond gift is called fake, and she's even banned from the table!",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000119953/41000119953.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Family",
+    "Strong Female Lead",
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 63,
+   "rating": null,
+   "card_view_count": 51855367,
+   "follow_count": 1302552,
+   "shelf_time": "2025-08-17 15:00:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:29.271Z",
+   "view_count": 51855367,
+   "chapters_listed": 63,
+   "avg_episode_s": 85,
+   "paid_start": 17,
+   "languages": [
+    "de",
+    "ar",
+    "th",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es"
+   ]
+  },
+  {
+   "book_id": "42000038333",
+   "title": "Married to the Dragon King, Both Princes  Went Mad",
+   "blurb": "When Ayla walks away from her two fiances and accepts the feared Beast King's proposal, both princes risk their throne, their kingdom, and their lives to win back the woman they threw away.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038333/42000038333.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Second Chance",
+    "Love After Marriage"
+   ],
+   "genres": [
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 51,
+   "rating": null,
+   "card_view_count": 2944099,
+   "follow_count": 69556,
+   "shelf_time": "2026-12-10 10:00:02",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:30.148Z",
+   "view_count": 2944099,
+   "chapters_listed": 51,
+   "avg_episode_s": 94,
+   "paid_start": 15,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000036836",
+   "title": "Reborn to Ruin My Fake Daughter",
+   "blurb": "Evelyn, a top Hollywood producer, takes the fall for her adopted daughter, only to be betrayed and left to die. Reborn four years earlier, she vows to expose Claire, reclaim her stolen career, and restore everything to Nora, the biological daughter she once wronged. As family secrets and a long-planned conspiracy emerge, Evelyn and Nora fight through Hollywood’s ruthless world to win back their dignity, dreams, and future.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036836/42000036836.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Family Intrigue"
+   ],
+   "genres": [
+    "Revenge",
+    "Rebirth",
+    "Strong Female Lead",
+    "Comeback"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 2069731,
+   "follow_count": 52524,
+   "shelf_time": "2026-11-30 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:31.487Z",
+   "view_count": 2069731,
+   "chapters_listed": 50,
+   "avg_episode_s": 90,
+   "paid_start": 12,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000036897",
+   "title": "He Fell for Me While Wearing My Body",
+   "blurb": "After a kiss swaps the bodies of a bullied scholarship girl and a broke boxer, they must fake a romance to reclaim two cursed pendants. But the rich heir holding the missing half is tied to the boxer's vanished sister—and will kill to bury a school corruption scandal. To expose him, they must risk the bodies they desperately want back.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036897/42000036897.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Student",
+    "Contract Lover"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 2020369,
+   "follow_count": 52767,
+   "shelf_time": "2026-12-02 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:32.362Z",
+   "view_count": 2020369,
+   "chapters_listed": 50,
+   "avg_episode_s": 108,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000038210",
+   "title": "I Married a Mechanic, He's a Billionaire",
+   "blurb": "Heiress Vivian joins a family reality show, where her stepsister Leah secretly swaps the draw cards to pair her with Trevor, a mechanic from the slums, hoping to make her an online laughingstock. Having foreseen his rise as a battery genius and his tragic death, Vivian chooses to marry him. She funds his research and supports his gifted siblings. Together, they expose the Thorne family's plot to steal his patent, rewrite their fate, and find true love.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038210/42000038210.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Intrigue",
+    "Destined Love"
+   ],
+   "genres": [
+    "Romance",
+    "Marriage Before Love"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 3961481,
+   "follow_count": 91046,
+   "shelf_time": "2026-12-09 10:00:03",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:33.237Z",
+   "view_count": 3961481,
+   "chapters_listed": 50,
+   "avg_episode_s": 73,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000036912",
+   "title": "My Sister-in-Law Scorned Me, So I Dethroned My Brother",
+   "blurb": "Elowen, the Elven King's only daughter, is betrayed by her eldest brother Kaelen when his fiancée Morwen abuses her and plots to marry her off to an elderly Goblin King. Furious, her father comes to her rescue and strips Kaelen of his crown. Morwen then uses her unborn child to rally the Council against the King. Elowen exposes Morwen's affair with a stablehand and her pregnancy scheme, before choosing her loyal seventh brother Orion as the new Crown Prince.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036912/42000036912.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Strong Female Lead",
+    "Revenge"
+   ],
+   "genres": [
+    "Fantasy",
+    "Betrayal",
+    "Counterattack"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 367968,
+   "follow_count": 10736,
+   "shelf_time": "2026-12-04 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:34.111Z",
+   "view_count": 367968,
+   "chapters_listed": 50,
+   "avg_episode_s": 90,
+   "paid_start": 6,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000038174",
+   "title": "The Tiny Boss, Tiny Beast King",
+   "blurb": "Four-year-old Ruby can understand animals and use her touch to heal them and bring new life. When struggling zoo director Clara shelters her from the rain, Ruby sets out to save Clara's zoo from greedy rivals. Her miracles draw the attention of the powerful Hawke family, who recognize clues to their missing daughter. With a loyal army of animals at her side, Ruby must expose the people stealing Clara's future and discover the family she never knew she had.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038174/42000038174.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 52,
+   "rating": null,
+   "card_view_count": 2062596,
+   "follow_count": 50203,
+   "shelf_time": "2026-12-08 10:00:03",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:34.985Z",
+   "view_count": 2062596,
+   "chapters_listed": 52,
+   "avg_episode_s": 142,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000100669",
+   "title": "Revenge Marriage Sweet Love",
+   "blurb": "Cate's sister Rebecca had not only stolen her boyfriend Ethan, but had also stripped her of her inheritance. Fueled by desire for revenge, a drunken Cate impulsively decided to seduce Ethan's handsome uncle, Shaun, who later was ignited by Cate and fell madly in love despite his cold demeanor. However, when they both realized Shaun was mistaken as Ethan's uncle, Shaun realized that she initially approached him only for revenge against Ethan, putting their love to the test. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100669/41000100669.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Billionaire"
+   ],
+   "genres": [
+    "True Love",
+    "Marriage Before Love",
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 48,
+   "rating": null,
+   "card_view_count": 189308426,
+   "follow_count": 9660501,
+   "shelf_time": "2023-09-01 17:34:26",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:35.889Z",
+   "view_count": 189308426,
+   "chapters_listed": 48,
+   "avg_episode_s": 61,
+   "paid_start": 8,
+   "languages": [
+    "de",
+    "ar",
+    "ko",
+    "th",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100701",
+   "title": "Rebel in Devil's Shackle",
+   "blurb": "Sold out by someone in dark web, Nina Morgan bumps into mafia lord, Max Luther in the riches’ hunting game. Once an aristocracy, Nina is now dragged into inferno by Max, lost in sweetness and tortures. She finally makes up her mind to leave, but Max confines her no matter how many times she tries. It’s out of love, or of hatred? Overwhelmed by love and forbidden desire, the two hurt each other but simultaneously save each other. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100701/41000100701.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Forced Love",
+    "Revenge"
+   ],
+   "genres": [
+    "Romance",
+    "Toxic Relationship",
+    "Love Triangle"
+   ],
+   "audience": null,
+   "episode_count": 88,
+   "rating": null,
+   "card_view_count": 82166450,
+   "follow_count": 26154975,
+   "shelf_time": "2023-09-14 14:17:49",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:36.769Z",
+   "view_count": 82166450,
+   "chapters_listed": 88,
+   "avg_episode_s": 58,
+   "paid_start": 16,
+   "languages": [
+    "de",
+    "pt",
+    "in",
+    "en",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000100855",
+   "title": "The Lovers' Saga",
+   "blurb": "When Carmelia Sanders stepped in for Maeve Turner at the After Hours Club, a twist of fate led her into a night with Asher Lowery. However, Maeve took credit for Carmelia's encounter with Asher.  \r\nAsher woke up and found the pendant that Carmelia had left behind, becoming convinced that Maeve was the daughter of his savior. He deeply adored Maeve and even promised to make her his bride. \r\n",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100855/41000100855.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Modern"
+   ],
+   "genres": [
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 80,
+   "rating": null,
+   "card_view_count": 5794521,
+   "follow_count": 65014,
+   "shelf_time": "2023-10-31 15:08:15",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:37.648Z",
+   "view_count": 5794521,
+   "chapters_listed": 80,
+   "avg_episode_s": 98,
+   "paid_start": 11,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100832",
+   "title": "She’s the Apple of Their Eye",
+   "blurb": "Emily, the daughter of the illustrious Porter family, had her world upended when she learned she wasn't her parents' biological daughter. When the true Porter family heiress returned to claim her birthright, Emily was kicked out of the family. After rejoining her biological family, she discovered she was the heiress of the nation's wealthiest dynasty. She had five exceptional brothers who showered her with affection, two adoring parents, and a wealthy CEO fiancé. \r\n",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100832/41000100832.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Counterattack",
+    "Sweet Love",
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 98,
+   "rating": null,
+   "card_view_count": 16890628,
+   "follow_count": 2058730,
+   "shelf_time": "2023-10-27 14:41:03",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:38.988Z",
+   "view_count": 16890628,
+   "chapters_listed": 98,
+   "avg_episode_s": 68,
+   "paid_start": 10,
+   "languages": [
+    "ko",
+    "th",
+    "pt",
+    "in",
+    "zhHans",
+    "ja",
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000100836",
+   "title": "Sweetheart Wife",
+   "blurb": "Four years ago, Queenie Young was framed by Sandy Young and driven abroad by her father. She coincidentally rescued Shane Lawson abroad.Returning home four years later, Queenie found her fiance, Sam Fowler, cheating on her with Sandy. She impulsively married her best friend, Xander Lawson, but Xander took the wrong ID card because he was drunk. They accidentally registered Queenie's marriage with the male lead, Shane.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100836/41000100836.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Revenge"
+   ],
+   "genres": [
+    "Sweet Love",
+    "Comeback",
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 95,
+   "rating": null,
+   "card_view_count": 10098611,
+   "follow_count": 72807,
+   "shelf_time": "2023-10-26 13:37:11",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:39.862Z",
+   "view_count": 10098611,
+   "chapters_listed": 95,
+   "avg_episode_s": 78,
+   "paid_start": 11,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100714",
+   "title": "Profit Prophecy",
+   "blurb": "They say the chances of winning the lottery are the same as getting struck by lightning. So it'd be nut and absurd to have both happen to you, right? You're broke. You're abandoned. You're kicked out of your girl's house by her all-about-political image father. You've reached rock bottom. Lightning strikes. You are different now. You're gonna make all rich, spoiled folks respect you, envy you, or even better, fear you.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100714/41000100714.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Modern",
+    "The Chosen One"
+   ],
+   "genres": [
+    "Underdog Rise",
+    "Fantasy",
+    "Super Power",
+    "Sudden Wealth"
+   ],
+   "audience": null,
+   "episode_count": 60,
+   "rating": null,
+   "card_view_count": 3472177,
+   "follow_count": 38709,
+   "shelf_time": "2023-09-19 10:55:25",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:40.738Z",
+   "view_count": 3472177,
+   "chapters_listed": 60,
+   "avg_episode_s": 65,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000101854",
+   "title": "Flash Marriage with My Werewolf Husband",
+   "blurb": "To escape her abusive stepfather, Lisa takes the offer from a law firm in New York, where she unexpectedly flash-marries her boss. As she juggles work, she wants to bring the werewolf who once attacked her to justice, her boss becomes more and more suspicious… Caught between his mounting suspicion and her undeniable attraction to him, Lisa struggles with her next move.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000101854/41000101854.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Forced Love"
+   ],
+   "genres": [
+    "Romance",
+    "Werewolf",
+    "Wealthy",
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 74,
+   "rating": null,
+   "card_view_count": 93503092,
+   "follow_count": 27640510,
+   "shelf_time": "2024-01-15 17:04:43",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:41.612Z",
+   "view_count": 93503092,
+   "chapters_listed": 74,
+   "avg_episode_s": 88,
+   "paid_start": 8,
+   "languages": [
+    "de",
+    "pt",
+    "en",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000100424",
+   "title": "Jude's Sweet Pursuit",
+   "blurb": "Chelsea Swanson and Jude Lewis have been married for three years, but not many knew about it. \r\nDuring the day, she was his employee, satisfying his every whim. At night, she was the President's wife, lying in a custom-made sofa designed by Jude in his mansion, and playing with his dog.\r\nHowever, only he could lord her around. If anyone were to humiliate or bully her, he would stand up for her and crush them to pieces...",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100424/41000100424.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Billionaire"
+   ],
+   "genres": [
+    "Romance",
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 88,
+   "rating": null,
+   "card_view_count": 8093382,
+   "follow_count": 84344,
+   "shelf_time": "2023-06-14 13:36:31",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:42.949Z",
+   "view_count": 8093382,
+   "chapters_listed": 88,
+   "avg_episode_s": 78,
+   "paid_start": 12,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100423",
+   "title": "From Substitute Bride to Beloved Wife",
+   "blurb": "Mabel was originally the daughter of the wealthy Grant family. However, her happy family was torn apart when she was eight. Since then, her days were hard and challenging. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100423/41000100423.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Romance",
+    "Sweet Love",
+    "Marriage",
+    "Contract Marriage"
+   ],
+   "audience": null,
+   "episode_count": 100,
+   "rating": null,
+   "card_view_count": 26098089,
+   "follow_count": 116427,
+   "shelf_time": "2023-06-14 11:30:59",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:43.825Z",
+   "view_count": 26098089,
+   "chapters_listed": 100,
+   "avg_episode_s": 79,
+   "paid_start": 10,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100377",
+   "title": "Kim Is Mission Impossible",
+   "blurb": "Kimberly and Darren, never having met even once, had been married for three years. Few people knew of their marriage. One night, she accidentally entered the wrong room and had a wild night with a man she thought was a stranger. The next day, she left behind ten dollars for the man and ran away, not knowing that he was actually her husband. Upon returning to her work, Kimberly was surprised that the new CEO was the man from her wild night...",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100377/41000100377.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Billionaire"
+   ],
+   "genres": [
+    "Romance",
+    "Marriage"
+   ],
+   "audience": null,
+   "episode_count": 100,
+   "rating": null,
+   "card_view_count": 5433359,
+   "follow_count": 56927,
+   "shelf_time": "2023-05-18 11:38:28",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:44.701Z",
+   "view_count": 5433359,
+   "chapters_listed": 100,
+   "avg_episode_s": 66,
+   "paid_start": 7,
+   "languages": [
+    "ko",
+    "zhHans",
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000100376",
+   "title": "Henry's Imprisoned Wife",
+   "blurb": "Henry Saber's wife finds herself imprisoned—literally—and tortured by his own hands, leading her to give up on their relationship and leave him. However, Henry refuses to let her go, declaring that if she chose to stay by his side, she will stay with him for the rest of her life...",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100376/41000100376.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Billionaire",
+    "Forced Love"
+   ],
+   "genres": [
+    "Destiny",
+    "Romance",
+    "Twisted",
+    "Marriage"
+   ],
+   "audience": null,
+   "episode_count": 98,
+   "rating": null,
+   "card_view_count": 2847909,
+   "follow_count": 26554,
+   "shelf_time": "2023-05-18 11:13:12",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:46.045Z",
+   "view_count": 2847909,
+   "chapters_listed": 98,
+   "avg_episode_s": 78,
+   "paid_start": 10,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100403",
+   "title": "Hooked On You",
+   "blurb": "Nathan Young, the wealthiest man in Delphville, lost his fiancée in a car crash. The perpetrator, Emily Cohen, who was once a famous lawyer, was sentenced to three years in prison. When she got out, she became a street sweeper in destitution and got mixed up with Nathan by accident. She knelt on the floor begging him, \"Nathan, have mercy.\" Nathan merely snickered, \"Emily, I'm never going to let you go.\" They say that Nathan is cold-hearted, but he doted on Emily. By a twi",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100403/41000100403.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Forced Love",
+    "Revenge"
+   ],
+   "genres": [
+    "Destiny",
+    "Romance",
+    "Marriage"
+   ],
+   "audience": null,
+   "episode_count": 55,
+   "rating": null,
+   "card_view_count": 8548699,
+   "follow_count": 126387,
+   "shelf_time": "2023-06-07 15:46:21",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:46.926Z",
+   "view_count": 8548699,
+   "chapters_listed": 55,
+   "avg_episode_s": 48,
+   "paid_start": 10,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000104219",
+   "title": "Mafia's Good Girl",
+   "blurb": "Abducted by the mafia king, innocent Bella was forced to sign a contract with him in order to pay for her mother’s surgery. However, this contract that’s worthy of half a million dollars requires much more from Bella than she has ever imagined… The mafia king’s hardcore outer shell is slowly getting softened by Bella, while Bella gradually discovers her true self as well. But is it love, or just Stockholm syndrome?  ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000104219/41000104219.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Forced Love",
+    "Revenge"
+   ],
+   "genres": [
+    "Romance",
+    "Mafia"
+   ],
+   "audience": null,
+   "episode_count": 61,
+   "rating": null,
+   "card_view_count": 221712797,
+   "follow_count": 4550215,
+   "shelf_time": "2024-07-05 17:39:41",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:48.261Z",
+   "view_count": 221712797,
+   "chapters_listed": 61,
+   "avg_episode_s": 85,
+   "paid_start": 8,
+   "languages": [
+    "de",
+    "ko",
+    "pt",
+    "in",
+    "en",
+    "it",
+    "fr",
+    "es",
+    "vi",
+    "th",
+    "ja",
+    "pl",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000106089",
+   "title": "Spoiled by Four Billionaires",
+   "blurb": "Yvonne, who had no family of her own, financially supported her boyfriend Josh through his college years. However, once Josh found success, he left her for Clair, a woman with deep pockets. Together, Josh and Clair made Yvonne's life miserable, not realizing that Yvonne was actually a lost daughter of the wealthy Hoffman family. When her three powerful brothers and her fiancé finally located her, they rallied to her side to help her exact revenge on Josh.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000106089/41000106089.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Romance",
+    "Billionaire",
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 54,
+   "rating": null,
+   "card_view_count": 82457930,
+   "follow_count": 1461869,
+   "shelf_time": "2024-09-23 10:09:29",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:49.139Z",
+   "view_count": 82457930,
+   "chapters_listed": 54,
+   "avg_episode_s": 88,
+   "paid_start": 5,
+   "languages": [
+    "ja",
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000107757",
+   "title": "How to Divorce a Billionaire",
+   "blurb": "A female lawyer is unexpectedly hired by her estranged billionaire husband to be his divorce attorney. Amidst a series of misunderstandings, they rediscover their feelings for each other.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107757/41000107757.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Second Chance",
+    "Love After Marriage"
+   ],
+   "genres": [
+    "Romance",
+    "Billionaire",
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 60,
+   "rating": null,
+   "card_view_count": 32663740,
+   "follow_count": 591656,
+   "shelf_time": "2024-11-19 14:16:52",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:50.016Z",
+   "view_count": 32663740,
+   "chapters_listed": 60,
+   "avg_episode_s": 78,
+   "paid_start": 11,
+   "languages": [
+    "de",
+    "ko",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000107542",
+   "title": "The Best Mistake Ever",
+   "blurb": "A nerdy but smart girl, NIA, has a one night stand with billion-dollar fashion empire\r\nOwner, JAMES, and he mistakes Nia’s best friend, SELINE, for the girl he found\r\nhimself infatuated and had relations with. As Seline and Nia serve as his first and\r\nsecond assistant, the web of friendship and love gets beyond entangled…",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107542/41000107542.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Billionaire",
+    "Love Triangle"
+   ],
+   "genres": [
+    "Betrayal",
+    "Misunderstanding",
+    "Love Triangle"
+   ],
+   "audience": null,
+   "episode_count": 57,
+   "rating": null,
+   "card_view_count": 66042237,
+   "follow_count": 1058121,
+   "shelf_time": "2024-11-13 10:30:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:50.892Z",
+   "view_count": 66042237,
+   "chapters_listed": 57,
+   "avg_episode_s": 90,
+   "paid_start": 14,
+   "languages": [
+    "de",
+    "ko",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000107274",
+   "title": "Waking Up Married To My Crush!",
+   "blurb": "Jasmine awoke to find herself married her college crush Patrick – who is both handsome and wealthy! Yet, she quickly discovers that her marriage is sinking. A tragic accident had damaged her brain, erased the last few years of her life, trapping her at the age of 21. Determined not to spend her 25th year as a love-struck, subservient wife, Jasmine decides to reclaim her sparkle. This transformation gives Patrick a new perspective on Jasmine, he starts to fall in love with her",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000107274/41000107274.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Second Chance",
+    "Billionaire"
+   ],
+   "genres": [
+    "Romance",
+    "Billionaire",
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 62,
+   "rating": null,
+   "card_view_count": 68502092,
+   "follow_count": 1746388,
+   "shelf_time": "2024-11-05 11:00:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:51.773Z",
+   "view_count": 68502092,
+   "chapters_listed": 62,
+   "avg_episode_s": 95,
+   "paid_start": 13,
+   "languages": [
+    "de",
+    "ar",
+    "ko",
+    "th",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000105195",
+   "title": "Harvest of Ambition: A CEO's Odyssey",
+   "blurb": "After five years of working hard in the city, Derek Larsen becomes the CEO of Gilmore Group and orders the acquisition of all unsold vegetables in Ashville. Unexpectedly, his actions are met with doubt and mockery from his family and acquaintances instead of appreciation. His wife, Nina Hart, arrives to meet him in her secret lover, Simon Hall’s, car and claims that the acquisition is Simon’s deed. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105195/41000105195.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Modern",
+    "Revenge"
+   ],
+   "genres": [
+    "Urban"
+   ],
+   "audience": null,
+   "episode_count": 60,
+   "rating": null,
+   "card_view_count": 2726743,
+   "follow_count": 59831,
+   "shelf_time": "2024-08-07 18:18:50",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:52.655Z",
+   "view_count": 2726743,
+   "chapters_listed": 60,
+   "avg_episode_s": 101,
+   "paid_start": 11,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000100807",
+   "title": "Spoiling My Sweet Wife to Her Core",
+   "blurb": "On the day of the engagement, Anne Miller was framed in a cheating scandal. Her fiance, Shawn Smith, was furious and vowed never to marry Anne. She knew that her pretentious step-sister, Elsa Miller, was the mastermind behind it all. Shawn believed entirely in Elsa's lies. Devastated, Anne died with resentment and regret.A soul of a heroine—who shared the same name as Anne—transmigrated into Anne Miller's body and swore to avenge her.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100807/41000100807.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Strong Female Lead",
+    "Revenge"
+   ],
+   "genres": [
+    "Revenge",
+    "Sweet Love",
+    "Comeback"
+   ],
+   "audience": null,
+   "episode_count": 98,
+   "rating": null,
+   "card_view_count": 19223456,
+   "follow_count": 1215806,
+   "shelf_time": "2023-10-20 11:31:12",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:53.994Z",
+   "view_count": 19223456,
+   "chapters_listed": 98,
+   "avg_episode_s": 88,
+   "paid_start": 11,
+   "languages": [
+    "de",
+    "th",
+    "in",
+    "ja",
+    "en",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000103781",
+   "title": "Fated to My Cruel CEO",
+   "blurb": "Helen and Algar escaped an orphanage and embarked on separate journeys, with only their hearts connected by a promise that refuses to break. A fated reunion filled with love, secrets and echoes of their past.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103781/41000103781.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Revenge",
+    "Hidden Identity"
+   ],
+   "genres": [
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 57,
+   "rating": null,
+   "card_view_count": 74115747,
+   "follow_count": 2019347,
+   "shelf_time": "2024-06-03 16:11:32",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:54.870Z",
+   "view_count": 74115747,
+   "chapters_listed": 57,
+   "avg_episode_s": 83,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000103356",
+   "title": "One Fateful Night with My Boss",
+   "blurb": "After having a one-night stand with an old geezer for money, Anita said goodbye to this cold city and went abroad. Six years later, she comes back with her son and bumps into the legendary CEO, Tristan, who later turns out to be her new boss. Before she knows it, her son starts calling this handsome new boss: “dad”. Could this be fate?",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103356/41000103356.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Single Mom",
+    "Love After Marriage"
+   ],
+   "genres": [
+    "Romance",
+    "Family",
+    "Wealthy"
+   ],
+   "audience": null,
+   "episode_count": 56,
+   "rating": null,
+   "card_view_count": 115941251,
+   "follow_count": 4392178,
+   "shelf_time": "2024-05-07 11:44:13",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:55.747Z",
+   "view_count": 115941251,
+   "chapters_listed": 56,
+   "avg_episode_s": 105,
+   "paid_start": 12,
+   "languages": [
+    "de",
+    "ar",
+    "vi",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000105554",
+   "title": "Mated with My Fiance's Alpha Daddy",
+   "blurb": "Jessie finds herself in a perilous situation where she has been drugged and raped, only to be rescued by Alpha Andrew, who discovers they are mates. However, when Andrew attempts to establish a relationship with Jessie, she claims her engagement to another man.\r\nOn her wedding with Derek, it turns out Andrew is her fiance's dad....\r\nWhere will this \"forbidden love\" manipulated by fate ultimately lead?",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105554/41000105554.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Werewolf",
+    "Forbidden Love"
+   ],
+   "genres": [
+    "Romance",
+    "Forbidden Love"
+   ],
+   "audience": null,
+   "episode_count": 57,
+   "rating": null,
+   "card_view_count": 56364668,
+   "follow_count": 885907,
+   "shelf_time": "2024-08-29 23:46:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:56.625Z",
+   "view_count": 56364668,
+   "chapters_listed": 57,
+   "avg_episode_s": 67,
+   "paid_start": 6,
+   "languages": [
+    "de",
+    "pt",
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000105193",
+   "title": "After Divorce: I Become Heiress",
+   "blurb": "In order to get rid of her billionaire father’s overwhelming love, Sally hid her real identity as the wealthy heiress and chose to make her own living. Her husband Felix cheats on her. In retaliation, Sally married Aiden in a flash. Unknown to her, Aiden is CEO of Taylor family. After the divorce, Sally chose to reveal her identity but was jeered by Felix and others. Aiden didn’t believe her either. But when would Sally and Aiden know their real identities? ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105193/41000105193.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Billionaire"
+   ],
+   "genres": [
+    "Revenge",
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 57,
+   "rating": null,
+   "card_view_count": 65151381,
+   "follow_count": 1615915,
+   "shelf_time": "2024-08-09 08:20:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:57.504Z",
+   "view_count": 65151381,
+   "chapters_listed": 57,
+   "avg_episode_s": 74,
+   "paid_start": 14,
+   "languages": [
+    "th",
+    "in",
+    "ja",
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000105199",
+   "title": "One Night to Forever",
+   "blurb": "After a one-night stand with Layla Reed, Miles Zeller takes her snowflake necklace and instructs his men to treat her as his future wife. However, his subordinate mistakenly identifies Lana Reed as Layla, sparking a competition between the real Layla and the impostor for the title of Mrs. Zeller.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105199/41000105199.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Billionaire",
+    "Modern"
+   ],
+   "genres": [
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 62,
+   "rating": null,
+   "card_view_count": 21404157,
+   "follow_count": 351583,
+   "shelf_time": "2024-08-08 10:39:35",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:58.389Z",
+   "view_count": 21404157,
+   "chapters_listed": 62,
+   "avg_episode_s": 89,
+   "paid_start": 11,
+   "languages": [
+    "ko",
+    "th",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es"
+   ]
+  },
+  {
+   "book_id": "42000036902",
+   "title": "Mommy, Daddy Is The Crown Prince!",
+   "blurb": "Desperate to find a loving mother, Princess Mia disguises herself as a poor girl and meets Raina, a hardworking single mom who cares more about family than money. Touched by her kindness, Mia brings Raina home to meet her father, Adrian, the Crown Prince of Valoria. To test whether Raina truly loves him, Adrian pretends to be a broke palace gardener. But as their romance blossoms, Raina's scheming ex-husband threatens their newfound happiness.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036902/42000036902.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Single Mom"
+   ],
+   "genres": [
+    "Sweet Love",
+    "Concealed Identity"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 7160785,
+   "follow_count": 227316,
+   "shelf_time": "2026-12-03 10:00:02",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:14:59.264Z",
+   "view_count": 7160785,
+   "chapters_listed": 50,
+   "avg_episode_s": 106,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000100296",
+   "title": "The Inimitable Grand Duke",
+   "blurb": "He is the supreme Grand Duke, a powerful leader with the world at his command. With his return to the South Valley, he has taken up the mantle of bodyguard to the gorgeous company President. Watch as he conjures miraculous wealth while stomping through all the nobodies that dare stand in his way. There's a new sheriff in town — let's see who gets the last laugh!",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100296/41000100296.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "War God",
+    "Divine Tycoon"
+   ],
+   "genres": [
+    "Betrayal",
+    "Urban",
+    "Revenge"
+   ],
+   "audience": null,
+   "episode_count": 96,
+   "rating": null,
+   "card_view_count": 5891845,
+   "follow_count": 138383,
+   "shelf_time": "2024-01-09 13:56:42",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:00.139Z",
+   "view_count": 5891845,
+   "chapters_listed": 96,
+   "avg_episode_s": 74,
+   "paid_start": 10,
+   "languages": [
+    "ko",
+    "zhHans",
+    "en",
+    "es"
+   ]
+  },
+  {
+   "book_id": "41000100297",
+   "title": "Xander's Golden Era",
+   "blurb": "After he was tragically murdered, Xander Lewis, a top entrepreneur, was sent back in time to the beginning of the millennium! Dusting himself off and getting back on his feet, he welcomes his very own golden era!",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100297/41000100297.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Time Travel",
+    "Rebirth"
+   ],
+   "genres": [
+    "Popular",
+    "Urban",
+    "CEO",
+    "Counterattack"
+   ],
+   "audience": null,
+   "episode_count": 100,
+   "rating": null,
+   "card_view_count": 5294409,
+   "follow_count": 52406,
+   "shelf_time": "2024-01-09 17:00:56",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:01.478Z",
+   "view_count": 5294409,
+   "chapters_listed": 100,
+   "avg_episode_s": 74,
+   "paid_start": 8,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100331",
+   "title": "The Holy Joy King ",
+   "blurb": "An evil scheme brought tragedy upon all eighteen members of the Hoffman family ten years ago. Noah Hoffman had fallen off a cliff then, before being rescued by a grandmaster who taught him all that he knew. He yields the courage to enter the North army, starting from the lowest of ranks and eventually rising up to become a legendaryconqueror of the battlefield named the Holy Joy King! Ten years later, he returns to the city under a new alias Liam Holland, out for payback in w",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100331/41000100331.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "War God",
+    "Modern"
+   ],
+   "genres": [
+    "Urban",
+    "Revenge",
+    "Fantasy",
+    "Mystery"
+   ],
+   "audience": null,
+   "episode_count": 107,
+   "rating": null,
+   "card_view_count": 7593202,
+   "follow_count": 79986,
+   "shelf_time": "2023-05-04 11:02:36",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:02.896Z",
+   "view_count": 7593202,
+   "chapters_listed": 107,
+   "avg_episode_s": 67,
+   "paid_start": 10,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000100375",
+   "title": "Ultimate Food Deliveryman",
+   "blurb": "He was once the revered master of the Sky Medical Palace, respected by all. Obeying the orders of his master, he pretended to be a food deliveryman and married into the Lewis family for a year. In this duration, he plowed through countless side eyes and now... His one year duration is up—it is time to turn the tables around!",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100375/41000100375.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Son-in-Law",
+    "Divine Tycoon"
+   ],
+   "genres": [
+    "Urban",
+    "Twisted",
+    "Trending",
+    "Revenge"
+   ],
+   "audience": null,
+   "episode_count": 103,
+   "rating": null,
+   "card_view_count": 8148862,
+   "follow_count": 83559,
+   "shelf_time": "2023-05-19 18:14:08",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:04.235Z",
+   "view_count": 8148862,
+   "chapters_listed": 103,
+   "avg_episode_s": 68,
+   "paid_start": 13,
+   "languages": [
+    "zhHans",
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "42000036831",
+   "title": "That Beggar Is the Thunder Lord",
+   "blurb": "Once hailed as the Child of Prophecy, Ion was branded powerless, betrayed by his own family, and left for dead. Ten years later, he returns disguised as a lowly beggar, hiding a terrifying secret: he wields the divine thunder of Zeus himself. As his enemies rise to power and his father suffers under a cruel curse, Ion is ready to unleash his wrath. But when his true identity is revealed, who will survive his vengeance?",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036831/42000036831.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Tough Guy",
+    "Comeback Story"
+   ],
+   "genres": [
+    "Secret Identity",
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 60,
+   "rating": null,
+   "card_view_count": 7958043,
+   "follow_count": 185085,
+   "shelf_time": "2026-12-01 10:00:03",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:05.110Z",
+   "view_count": 7958043,
+   "chapters_listed": 60,
+   "avg_episode_s": 98,
+   "paid_start": 8,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000036909",
+   "title": "Mess with Me? My Baby Is a Lucky Charm!",
+   "blurb": "Slave maid Nina falls in love with the Roman nobleman Claire and becomes pregnant, only to be ruthlessly cast out by him and the vicious Amelia. In her darkest hour, the God of Fortune reincarnates as Nina's child, using boundless divine power to help her rewrite her destiny. Rising from nothing to overnight fame, Nina steadily paves her way to becoming the wealthiest person in Rome, ultimately forcing the abusers who once humiliated her to their knees to beg for mercy.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036909/42000036909.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Single Mom",
+    "Historical"
+   ],
+   "genres": [
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 359659,
+   "follow_count": 13068,
+   "shelf_time": "2026-12-01 10:00:02",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:06.451Z",
+   "view_count": 359659,
+   "chapters_listed": 50,
+   "avg_episode_s": 73,
+   "paid_start": 11,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000036901",
+   "title": "The Beggar Vampire King",
+   "blurb": "Reis, the mightiest vampire, roams as a ragged beggar. Betrayed and crippled by his kin, he is rescued by a vampire hunter band who mock him as a magicless nobody. When vampire vanguards lay siege to the city and all hope fades, his dormant blood power surges forth. The hunters learn with terror: their scorned beggar is the legendary Vampire Monarch.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036901/42000036901.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Comeback Story",
+    "A Nobody"
+   ],
+   "genres": [
+    "Secret Identity"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 2063139,
+   "follow_count": 47937,
+   "shelf_time": "2026-12-02 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:07.326Z",
+   "view_count": 2063139,
+   "chapters_listed": 50,
+   "avg_episode_s": 109,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000036900",
+   "title": "Wasteland: My Driver Is a Hidden Ranger",
+   "blurb": "Five years after the legendary Desert Ranger vanished, a drifter named John takes a fifty-kilo gold job escorting heiress Ella Hodgman across the Death Sands to Sector 23. Hunted from all sides, the pair slowly learn to trust each other. When the road ends at an impassable canyon and Ella is taken at gunpoint, John must do the one thing he swore never to do again: bring the Desert Ranger back. He risks everything to save her—and finish the journey they started together.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000036900/42000036900.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Tough Guy",
+    "Comeback Story"
+   ],
+   "genres": [
+    "Secret Identity",
+    "Super Power",
+    "Mystery"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 363540,
+   "follow_count": 13956,
+   "shelf_time": "2026-12-01 10:00:03",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:08.201Z",
+   "view_count": 363540,
+   "chapters_listed": 50,
+   "avg_episode_s": 110,
+   "paid_start": 8,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000100374",
+   "title": "Never Too Late for Love",
+   "blurb": "A daughter of a wealthy family was swapped out at birth. From then on, she had been on the receiving end of bullying and malicious schemes until a rich, young man came along and showered her with love.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000100374/41000100374.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Revenge",
+    "Destined Love"
+   ],
+   "genres": [
+    "Destiny",
+    "Romance",
+    "Marriage"
+   ],
+   "audience": null,
+   "episode_count": 101,
+   "rating": null,
+   "card_view_count": 5270356,
+   "follow_count": 165510,
+   "shelf_time": "2023-05-18 14:59:41",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:09.078Z",
+   "view_count": 5270356,
+   "chapters_listed": 101,
+   "avg_episode_s": 85,
+   "paid_start": 10,
+   "languages": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000105764",
+   "title": "Love The Way You Lie",
+   "blurb": "Molly’s sister didn’t just swipe her boyfriend Connor—she also snatched her inheritance, leaving Molly high and dry. Fueled by alcohol and vengeance, Molly hatches a wild plan: seduce Connor’s attractive uncle, Adrian. Little does she know, her half-baked scheme works a little too well, because Adrian soon finds himself head over heels for Molly. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000105764/41000105764.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Revenge"
+   ],
+   "genres": [
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 59,
+   "rating": null,
+   "card_view_count": 144339986,
+   "follow_count": 3689836,
+   "shelf_time": "2024-09-03 17:00:46",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:09.955Z",
+   "view_count": 144339986,
+   "chapters_listed": 59,
+   "avg_episode_s": 70,
+   "paid_start": 8,
+   "languages": [
+    "de",
+    "vi",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "it",
+    "fr",
+    "pl",
+    "es",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000104560",
+   "title": "Years of Dedication: Her Path to Glory",
+   "blurb": "In the pressure-cooker town of Cluville, college entrance exam results are a matter of life and death—socially, that is. On announcement day, rumors swirl around Dave and Sue Cole. Sue's results are shrouded in secrecy, sparking whispers and scorn from the judgmental villagers. But what if Sue's hidden score holds a truth that could shatter expectations and send shockwaves across the nation? ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000104560/41000104560.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Strong Female Lead",
+    "Hidden Identity"
+   ],
+   "genres": [
+    "True Love",
+    "Family"
+   ],
+   "audience": null,
+   "episode_count": 80,
+   "rating": null,
+   "card_view_count": 13380903,
+   "follow_count": 338739,
+   "shelf_time": "2024-07-23 15:26:22",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:11.294Z",
+   "view_count": 13380903,
+   "chapters_listed": 80,
+   "avg_episode_s": 101,
+   "paid_start": 18,
+   "languages": [
+    "ar",
+    "ko",
+    "in",
+    "ja",
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000102472",
+   "title": "Fortunes Unveiled: My Husband Is a Big Shot",
+   "blurb": "On the first day of Chinese New Year, Jay Wade pays a visit to his wife's family, only to be ill-treated with contempt. Little do they know that Jay is, in fact, the chairman of Win Corp, one of the top ten companies in the world.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102472/41000102472.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Modern",
+    "Family Intrigue"
+   ],
+   "genres": [
+    "Urban",
+    "Divine Tycoon"
+   ],
+   "audience": null,
+   "episode_count": 89,
+   "rating": null,
+   "card_view_count": 94593711,
+   "follow_count": 9417329,
+   "shelf_time": "2024-03-01 16:20:56",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:12.169Z",
+   "view_count": 94593711,
+   "chapters_listed": 89,
+   "avg_episode_s": 95,
+   "paid_start": 9,
+   "languages": [
+    "de",
+    "ko",
+    "pt",
+    "in",
+    "en",
+    "it",
+    "fr",
+    "es",
+    "zh",
+    "ar",
+    "vi",
+    "th",
+    "ja",
+    "pl",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000102849",
+   "title": "The Unrivaled Overlord",
+   "blurb": "Theo Larsen, alias the Overlord, commands a Wolf Army of a million strong. Shrouding his identity, he ties the knot with Sarah Welsh, the daughter of the prosperous Welsh family, securing the future of Glory Group before ascending to the pinnacle of his life.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102849/41000102849.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "War God",
+    "Modern"
+   ],
+   "genres": [
+    "Urban"
+   ],
+   "audience": null,
+   "episode_count": 93,
+   "rating": null,
+   "card_view_count": 36530563,
+   "follow_count": 1160940,
+   "shelf_time": "2024-03-22 14:02:30",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:13.514Z",
+   "view_count": 36530563,
+   "chapters_listed": 93,
+   "avg_episode_s": 90,
+   "paid_start": 10,
+   "languages": [
+    "de",
+    "ar",
+    "vi",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es",
+    "zh",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000102839",
+   "title": "A Breath Away From Forever",
+   "blurb": "Five years ago, Callista Summers rescued Jeremiah Fuller when he was drugged. She then pursued her career abroad, driven by her initial self-doubt as a housekeeper. Over time, Callista became a renowned designer and a devoted mother to her son, Scotty Fuller. When she learns of Jeremiah’s kidney failure, she selflessly returns to donate her kidney, saving him once more. However, misunderstandings breed animosity between them.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102839/41000102839.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Second Chance",
+    "Single Mom"
+   ],
+   "genres": [
+    "Counterattack",
+    "Bitter Love"
+   ],
+   "audience": null,
+   "episode_count": 104,
+   "rating": null,
+   "card_view_count": 28193742,
+   "follow_count": 419932,
+   "shelf_time": "2024-03-21 17:36:58",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:14.390Z",
+   "view_count": 28193742,
+   "chapters_listed": 104,
+   "avg_episode_s": 117,
+   "paid_start": 14,
+   "languages": [
+    "de",
+    "vi",
+    "ko",
+    "in",
+    "zhHans",
+    "ja",
+    "en",
+    "es",
+    "zh",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000102810",
+   "title": "Return of the Dominant Queen",
+   "blurb": "Layla Moore, formerly the second-in-command at Seradel Palace, moved to Redville with her daughter, Clara Moore. Six months ago, Clara married Harry Chase, who has subjected her to abuse and violence. Not only is Harry a poor husband, but he also conspires with a bandit named Michael Kane for personal gain. As word of their schemes spreads, Layla returns to Seradel, reclaiming her throne as queen to save her daughter and thwart Michael's conspiracy once and for all.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102810/41000102810.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Strong Female Lead",
+    "Single Mom"
+   ],
+   "genres": [
+    "Avenge"
+   ],
+   "audience": null,
+   "episode_count": 65,
+   "rating": null,
+   "card_view_count": 16250215,
+   "follow_count": 306516,
+   "shelf_time": "2024-03-21 17:03:14",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:15.265Z",
+   "view_count": 16250215,
+   "chapters_listed": 65,
+   "avg_episode_s": 105,
+   "paid_start": 10,
+   "languages": [
+    "vi",
+    "ko",
+    "in",
+    "en",
+    "es",
+    "zh",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000103437",
+   "title": "CEO’s Substitute Wife",
+   "blurb": "Framed and abandoned, Alice, the adopted daughter of the influential Dunn family, faced a relentless betrayal. Ariel, her long-lost twin, who walks in as Alice to seek vengeance. With the enigmatic Vincent by her side, Ariel navigates a treacherous path of deceit and danger. As their quest for retribution unfolds, dark secrets emerge, blurring the line between ally and enemy.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103437/41000103437.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Strong Female Lead",
+    "Revenge"
+   ],
+   "genres": [
+    "Revenge"
+   ],
+   "audience": null,
+   "episode_count": 60,
+   "rating": null,
+   "card_view_count": 46268780,
+   "follow_count": 712980,
+   "shelf_time": "2024-05-10 10:41:35",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:16.141Z",
+   "view_count": 46268780,
+   "chapters_listed": 60,
+   "avg_episode_s": 90,
+   "paid_start": 5,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000103670",
+   "title": "Trails of Hope: His Journey Back Home",
+   "blurb": "Theo Levy lost contact with his parents 20 years ago due to a car accident. Fortunately, he was adopted by the chairman of Boyd Group, who raised him into the man he is today. Now that he has finally returned to his hometown, he swears to find his biological parents with the pendant he has.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000103670/41000103670.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Family Bonds",
+    "Modern"
+   ],
+   "genres": [
+    "Urban"
+   ],
+   "audience": null,
+   "episode_count": 88,
+   "rating": null,
+   "card_view_count": 103909010,
+   "follow_count": 10986020,
+   "shelf_time": "2024-05-24 16:56:49",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:17.020Z",
+   "view_count": 103909010,
+   "chapters_listed": 88,
+   "avg_episode_s": 87,
+   "paid_start": 12,
+   "languages": [
+    "de",
+    "ar",
+    "th",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "it",
+    "fr",
+    "es",
+    "zh"
+   ]
+  },
+  {
+   "book_id": "41000104494",
+   "title": "Love's Detour to Destiny",
+   "blurb": "Mia Cole has been married to Joe Holt for three years when she catches him in bed with Sue Cole on the day of their third wedding anniversary. After seeking a divorce, Mia reclaims her title as the founder of MY Corp and overcomes Sue, resolving the misunderstandings between herself and Joe. Having gone through thick and thin together, they finally end up as a happy couple.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000104494/41000104494.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Second Chance",
+    "Love After Marriage"
+   ],
+   "genres": [
+    "Sweet Love",
+    "CEO"
+   ],
+   "audience": null,
+   "episode_count": 85,
+   "rating": null,
+   "card_view_count": 37568993,
+   "follow_count": 695563,
+   "shelf_time": "2024-07-25 10:30:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:17.893Z",
+   "view_count": 37568993,
+   "chapters_listed": 85,
+   "avg_episode_s": 99,
+   "paid_start": 12,
+   "languages": [
+    "de",
+    "ar",
+    "ko",
+    "th",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es",
+    "zh",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000102880",
+   "title": "The Deal with Love",
+   "blurb": "Katherine, a single girl with no intimate relationship, gets knocked up to her own surprise, like Virgin Marry. Right upon she gets informed of the pregnancy, her CEO Felix's fiancée jumps out claiming that the mysterious father of the baby is Katherine’s boss, Felix Morgan. However, Mr. Morgan seems to have no clue nor interest in this unexpected baby…",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102880/41000102880.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Billionaire",
+    "Forced Love"
+   ],
+   "genres": [
+    "Romance",
+    "Contract Marriage"
+   ],
+   "audience": null,
+   "episode_count": 51,
+   "rating": null,
+   "card_view_count": 50439239,
+   "follow_count": 2925366,
+   "shelf_time": "2024-03-25 17:08:15",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:18.768Z",
+   "view_count": 50439239,
+   "chapters_listed": 51,
+   "avg_episode_s": 79,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "41000102982",
+   "title": "I Wish It Were You",
+   "blurb": "Bound by a family alliance, Isabel found herself reluctantly married to a stranger named Jared. Despite being wed for a year, their encounters were so scarce they could barely recall each other's faces. As Isabel navigated her new life at work, she unexpectedly fell deeply for her boss—the billionaire Lorenzo Bellini. Through a series of jaw-dropping twists, Isabel was stunned to discover that the captivating Lorenzo was, in fact, her husband Jared in name...",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000102982/41000102982.jpg@w=360&h=640",
+   "author": "Webfic",
+   "tags": [
+    "Love After Marriage",
+    "Billionaire"
+   ],
+   "genres": [
+    "Sweet Love"
+   ],
+   "audience": null,
+   "episode_count": 78,
+   "rating": null,
+   "card_view_count": 441282385,
+   "follow_count": 26233987,
+   "shelf_time": "2024-04-01 17:48:38",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:20.133Z",
+   "view_count": 441282385,
+   "chapters_listed": 78,
+   "avg_episode_s": 61,
+   "paid_start": 12,
+   "languages": [
+    "de",
+    "vi",
+    "ja",
+    "en",
+    "it",
+    "pl",
+    "es",
+    "tr"
+   ]
+  },
+  {
+   "book_id": "41000103524",
+   "title": "Fortunes Unveiled: My Husband Is a Big Shot（DUBBED）",
+   "blurb": "On the first day of Chinese New Year, Jay Wade pays a visit to his wife's family, only to be ill-treated with contempt. Little do they know that Jay is, in fact, the chairman of Win Corp, one of the top ten companies in the world.",
+   "cover": "",
+   "author": "Webfic",
+   "tags": [
+    "Modern",
+    "Revenge"
+   ],
+   "genres": [
+    "Urban",
+    "Divine Tycoon"
+   ],
+   "audience": null,
+   "episode_count": 89,
+   "rating": null,
+   "card_view_count": 164257431,
+   "follow_count": 11738441,
+   "shelf_time": "2024-05-15 11:29:14",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:21.260Z",
+   "view_count": 164257431,
+   "chapters_listed": 89,
+   "avg_episode_s": 95,
+   "paid_start": 9,
+   "languages": [
+    "ar",
+    "ko",
+    "th",
+    "pt",
+    "in",
+    "ja",
+    "en",
+    "fr",
+    "es"
+   ]
+  },
+  {
+   "book_id": "42000039235",
+   "title": "I Raised His Mistress's Son—Never Again!",
+   "blurb": "Reborn, Victoria remembers how Ryan’s “adopted” baby—his mistress Emily’s son—destroyed her life. This time, she refuses to raise him and leaves the baby at Emily’s door. But Ryan secretly used her ID to make her the legal adoptive mother. When the baby is hospitalized, he and Emily pressure her to sign treatment forms. Victoria finally says no—and exposes Emily’s lie about never seeing the baby. What else is Ryan hiding?",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039235/42000039235.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Second Chance",
+    "Revenge"
+   ],
+   "genres": [
+    "Revenge"
+   ],
+   "audience": null,
+   "episode_count": 40,
+   "rating": null,
+   "card_view_count": 31061,
+   "follow_count": 4812,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:22.138Z",
+   "view_count": 31061,
+   "chapters_listed": 40,
+   "avg_episode_s": 71,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039213",
+   "title": "The Heiress You Can't Have",
+   "blurb": "Audrey, a wealthy heiress, goes undercover as an intern to evaluate her boyfriend Ryan, only to uncover his infidelity and corruption. Humiliated by Ryan and his mistress, Audrey fights back. With the support of her powerful father and billionaire grandfather, she exposes their schemes, brings her enemies to justice, and ultimately leaves her painful past behind to find true love and happiness.Audrey, a wealthy heiress, goes undercover as an intern to evaluate her boyfriend R",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039213/42000039213.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Romance"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 53032,
+   "follow_count": 4490,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:23.060Z",
+   "view_count": 53032,
+   "chapters_listed": 50,
+   "avg_episode_s": 94,
+   "paid_start": 11,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039151",
+   "title": "Betrayed and Fired, I Became the Fish King",
+   "blurb": "After three years at sea, Ethan Reed is robbed, beaten, and blacklisted by his ruthless boss. His fiancée is forced to marry another man. With a rusted icebreaker and his late father's secret sea chart, Ethan dares to cross Devil's Reef for the legendary Golden Bay. One impossible catch makes him Alaska's new Fish King—but a $50 million pirate wreck holds a deadly secret. Now his former boss is hunting him, unaware Ethan is closing in on the truth behind his parents' deaths.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039151/42000039151.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Tough Guy",
+    "A Nobody"
+   ],
+   "genres": [
+    "Underdog Rise",
+    "Revenge"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 33843,
+   "follow_count": 3409,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:24.053Z",
+   "view_count": 33843,
+   "chapters_listed": 50,
+   "avg_episode_s": 83,
+   "paid_start": 8,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039182",
+   "title": "The Beast Kings' Favorite Vet",
+   "blurb": "To pay for his mom's million-dollar surgery, city vet Leo takes a mysterious job at a remote rescue station on Mount Olympus. His new patients are a bear cub, a fawn, an eagle, a rabbit, and a tiny snake. He has no idea they're the Five Beast Kings in disguise. Leo thinks they need his protection. When he's dragged into the Underworld, the gods are about to find out who really needs protecting.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039182/42000039182.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "The Chosen One",
+    "Group Pampering"
+   ],
+   "genres": [
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 39285,
+   "follow_count": 3973,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:24.928Z",
+   "view_count": 39285,
+   "chapters_listed": 50,
+   "avg_episode_s": 89,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039005",
+   "title": "I'm Really Not the Supreme Archmage",
+   "blurb": "Allen Walker thinks he's hopeless at magic. With Chloe Stuart by his side, he saves a magic academy from the Dark Archmage and discovers he's the world's only supreme archmage.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039005/42000039005.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Level-Up",
+    "A Nobody"
+   ],
+   "genres": [
+    "Secret Identity",
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 51,
+   "rating": null,
+   "card_view_count": 93030,
+   "follow_count": 5995,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:25.803Z",
+   "view_count": 93030,
+   "chapters_listed": 51,
+   "avg_episode_s": 73,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039159",
+   "title": "Flash-Married Unconscious Don, But His Kids Adore Me",
+   "blurb": "After serving eight years in prison for her son's crime, Clara is abandoned by her husband and son. At fifty, she enters a contract marriage with Alexander, a feared Mafia don who has been unresponsive for five years. With her nursing skills and fearless attitude, she wins over his rebellious children and helps him wake up. Now her old family wants her back, but the new matriarch has other plans.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039159/42000039159.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Family Bonds",
+    "Single Dad"
+   ],
+   "genres": [
+    "Family",
+    "Marriage Before Love",
+    "Counterattack",
+    "Strong Female Lead",
+    "Contract Marriage"
+   ],
+   "audience": null,
+   "episode_count": 51,
+   "rating": null,
+   "card_view_count": 46146,
+   "follow_count": 6197,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:26.830Z",
+   "view_count": 46146,
+   "chapters_listed": 51,
+   "avg_episode_s": 121,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000038925",
+   "title": "The Secret Twins of the Mafia Boss",
+   "blurb": "Single mother and nurse Iris has searched seven years for the twin son lost in a hospital fire. When her son Enzo meets Otto, the silent heir of mafia boss Giovanni Moretti, the identical boys secretly switch places to reunite their parents. As enemies target the family and frame Iris, the truth emerges: Giovanni is their father, Otto is the missing twin, and a family divided by tragedy finally finds love and a second chance.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038925/42000038925.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Family Bonds",
+    "Single Mom"
+   ],
+   "genres": [
+    "Mafia"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 97126,
+   "follow_count": 7648,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:27.707Z",
+   "view_count": 97126,
+   "chapters_listed": 50,
+   "avg_episode_s": 97,
+   "paid_start": 10,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039006",
+   "title": "The Magical Campus Sweetheart",
+   "blurb": "Too broke to keep his Chaos affinity daughter alive, the Dark King sends five-year-old Luna to find her mother, the Light Realm's most powerful headmistress. But a scheming professor tricks her away, and she becomes the adored little sister of the realm's poorest academy. Wielding a forbidden magic she must hide, the tiny powerhouse tames monsters and humbles every bully, but each spell brings her closer to death and to a mother who doesn't know she exists.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039006/42000039006.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Family Bonds",
+    "Strong Female Lead"
+   ],
+   "genres": [
+    "Fantasy"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 90101,
+   "follow_count": 6154,
+   "shelf_time": "2026-12-19 10:00:01",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:28.599Z",
+   "view_count": 90101,
+   "chapters_listed": 50,
+   "avg_episode_s": 78,
+   "paid_start": 11,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039765",
+   "title": "I Revealed My Royalty, He Lost Everything",
+   "blurb": "Elven Princess Etheline conceals her identity as a rabbit beastkin to marry Sarus, using her royal power to raise the Ford family into Adan City's top power. Yet Sarus cheats with his mistress Viola, letting her and her mother brutally abuse Etheline and her father, Harrison, who are visiting incognito at a victory banquet. At her darkest moment, Etheline summons her childhood friend Lucian, and the Elven Empress descends to save the day. ",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039765/42000039765.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Strong Female Lead",
+    "Revenge"
+   ],
+   "genres": [
+    "Revenge",
+    "Strong Female Lead"
+   ],
+   "audience": null,
+   "episode_count": 46,
+   "rating": null,
+   "card_view_count": 27048,
+   "follow_count": 4054,
+   "shelf_time": "2026-12-19 10:00:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:29.479Z",
+   "view_count": 27048,
+   "chapters_listed": 46,
+   "avg_episode_s": 105,
+   "paid_start": 7,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039240",
+   "title": "10th Anniversary: I Give My Husband to My Bestie",
+   "blurb": "On our tenth anniversary my best friend Maggie fakes terminal cancer and asks to borrow my husband for one last wedding. Last time I refused, and her fake suicide cost me my family and fifteen years. This time I say yes. I hand him over, sign the divorce, and let them destroy each other. Her cancer is a lie, and I hold the proof.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039240/42000039240.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Caught Cheating",
+    "Justice Served"
+   ],
+   "genres": [
+    "Counterattack"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 108165,
+   "follow_count": 4867,
+   "shelf_time": "2026-12-19 10:00:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:30.356Z",
+   "view_count": 108165,
+   "chapters_listed": 50,
+   "avg_episode_s": 70,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000038775",
+   "title": "Godfather's Dark Rose: Fatal Temptation for the President",
+   "blurb": "Cheryl, raised by the ruthless godfather Damian, is the Dark Rose sent to take down President Boris. Sent undercover as a glamorous socialite, she never expects Boris has spent a decade searching for her. His brother, General Cedric assigned to monitor her, also falls under her spell. Caught between the godfather’s control, the president’s love and the general’s quiet obsession, can she escape this deadly game of power?",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000038775/42000038775.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Forbidden Love",
+    "Love Triangle"
+   ],
+   "genres": [
+    "Mafia",
+    "Revenge",
+    "Forbidden Love"
+   ],
+   "audience": null,
+   "episode_count": 90,
+   "rating": null,
+   "card_view_count": 69246,
+   "follow_count": 5966,
+   "shelf_time": "2026-12-19 10:00:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:31.233Z",
+   "view_count": 69246,
+   "chapters_listed": 90,
+   "avg_episode_s": 84,
+   "paid_start": 16,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "book_id": "42000039237",
+   "title": "After Leaving Him, I Married His Worst Enemy",
+   "blurb": "When pregnant Olivia Taylor begs for a ride to the hospital, her husband Noah refuses, claiming he's a germaphobe. Then she sees another woman in his passenger seat and discovers the woman is his legal wife. Noah's betrayal costs Olivia everything she thought they had. The man who finally comes to her aid is James Blackwood, Noah's most dangerous rival.",
+   "cover": "https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000039237/42000039237.jpg@w=360&h=640",
+   "author": null,
+   "tags": [
+    "Revenge",
+    "Counterattack"
+   ],
+   "genres": [
+    "Betrayal"
+   ],
+   "audience": null,
+   "episode_count": 50,
+   "rating": null,
+   "card_view_count": 113823,
+   "follow_count": 7385,
+   "shelf_time": "2026-12-19 10:00:00",
+   "status": null,
+   "free": null,
+   "language": "ENGLISH",
+   "fetched_at": "2026-12-19T10:15:32.566Z",
+   "view_count": 113823,
+   "chapters_listed": 50,
+   "avg_episode_s": 87,
+   "paid_start": 9,
+   "languages": [
+    "en"
+   ]
+  }
+ ]
+}
